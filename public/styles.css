@@ -113,3 +113,8 @@ blockquote.long { font-size: 19px; }
 .sheet h4 { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--scripture); margin: 0 0 12px; }
 .sheet .scripture { font-size: 18.5px; --accent: var(--scripture); }
 .sheet .cite { margin-top: 14px; }
+
+@media (max-height: 700px) {
+  .slide { padding-top: calc(52px + env(safe-area-inset-top)); padding-bottom: calc(46px + env(safe-area-inset-bottom)); }
+  .dots { bottom: calc(16px + env(safe-area-inset-bottom)); } .deeper { bottom: calc(28px + env(safe-area-inset-bottom)); }
+}

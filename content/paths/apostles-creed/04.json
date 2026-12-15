@@ -74,7 +74,7 @@
         {
           "type": "history",
           "title": "A summary older than the Gospels",
-          "body": "Paul wrote 1 Corinthians in the mid-50s, but he says he is passing on what he himself received: died, buried, raised, appeared. The phrasing is compact and formula-like. Many scholars, including skeptical ones, think Paul received it within a few years of the crucifixion. It is the creed's oldest ancestor, already in the New Testament.",
+          "body": "Paul wrote 1 Corinthians in the mid-50s, but he says he is passing on what he himself received: died, buried, raised, appeared. The phrasing is compact and formula-like. Many scholars, including skeptical ones, think Paul received it within a few years of the crucifixion. It is an early ancestor of the creed, already inside the New Testament.",
           "refs": ["1 Corinthians 15:3-8"]
         }
       ]
@@ -86,7 +86,7 @@
           "type": "doctrine",
           "title": "He descended to the dead",
           "body": "Having truly died, Jesus entered the realm of the dead, as every human does at death. At Pentecost Peter applied Psalm 16 to him: God would not abandon his soul to Hades, nor let him undergo decay. This phrase was not in the old Roman creed; it first appears in creeds in the mid-300s.",
-          "refs": ["Acts 2:24-31", "Psalms 16:10", "Matthew 12:40", "Romans 10:7"]
+          "refs": ["Acts 2:29-32", "Psalms 16:10", "Matthew 12:40", "Romans 10:7"]
         },
         {
           "type": "word",
@@ -95,7 +95,7 @@
           "lang": "Greek",
           "gloss": "the realm of the dead",
           "body": "In the New Testament, *Hades*, like Hebrew *Sheol*, usually names the realm of the dead in general, not the place of final punishment, for which Jesus uses *Gehenna*. Older English used *hell* for both. That is why many modern versions of the creed say *he descended to the dead*.",
-          "refs": ["Psalms 16:10", "Acts 2:27", "Matthew 10:28"]
+          "refs": ["Psalms 16:10", "Acts 2:31", "Matthew 10:28"]
         },
         {
           "type": "misread",

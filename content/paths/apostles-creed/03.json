@@ -58,13 +58,13 @@
         {
           "type": "doctrine",
           "title": "Our Lord",
-          "body": "\"Jesus is Lord\" was the earliest Christian confession. In the Greek Old Testament, *Kyrios*, Lord, stood in place of God's own name. So when Paul applies to Jesus the prophet's words about calling on the name of the LORD, or says every knee will bow to him, he puts Jesus where Israel put God alone.",
+          "body": "\"Jesus is Lord\" is among the earliest Christian confessions. In the Greek Old Testament, *Kyrios*, Lord, stood in place of God's own name. So when Paul applies to Jesus the prophet's words about calling on the name of the LORD, or says every knee will bow to him, he puts Jesus where Israel put God alone.",
           "refs": ["Romans 10:9-13", "Philippians 2:9-11", "1 Corinthians 12:3", "Joel 2:32"]
         },
         {
           "type": "history",
           "title": "Christ or Caesar",
-          "body": "Around 155, the aged bishop Polycarp of Smyrna was arrested. According to the account of his martyrdom, an official urged him: what harm is there in calling Caesar Lord and offering incense, to save your life? Polycarp refused and was burned. To confess Jesus as Lord was to name someone above the emperor."
+          "body": "Around 155, the aged bishop Polycarp of Smyrna was arrested. According to the account of his martyrdom, an official urged him: what harm is there in calling Caesar Lord and offering incense, to save your life? Polycarp refused and was put to death. To confess Jesus as Lord was to name someone above the emperor."
         }
       ]
     },
@@ -114,7 +114,9 @@
           "author": "Athanasius of Alexandria",
           "work": "On the Incarnation",
           "location": "Section 54",
-          "body": "Athanasius later defended Nicaea for decades. By \"made God\" he means sharing in God's life and immortality, not becoming God by nature."
+          "year": "4th century",
+          "body": "Athanasius, the great defender of Nicaea, does not mean that we become God by nature; there is one God. He means that by grace we share in God's own life and immortality, what Peter calls becoming \"partakers of the divine nature\".",
+          "refs": ["2 Peter 1:4"]
         }
       ]
     },

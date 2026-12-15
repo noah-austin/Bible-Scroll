@@ -202,6 +202,11 @@ function feed(items, startIndex, title) {
     stop.dataset.filled = '1';
     stop.innerHTML = stopHtml(items[i]);
     const slides = stop.querySelector('.slides');
+    // On short screens, scale a slide's content down until it fits (to a floor; beyond that it scrolls).
+    for (const sl of stop.querySelectorAll('.slide')) {
+      const inner = sl.firstElementChild;
+      for (let z = 0.95; sl.scrollHeight > sl.clientHeight + 1 && z >= 0.72; z -= 0.04) inner.style.zoom = z;
+    }
     const dots = stop.querySelectorAll('.dots i');
     if (dots.length) slides.addEventListener('scroll', () => {
       const k = Math.round(slides.scrollLeft / slides.clientWidth);
