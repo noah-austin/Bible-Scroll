@@ -54,6 +54,7 @@ def patch(b, c, v, old, new):
     books[b][c][v] = books[b][c][v].replace(old, new).strip()
 patch('Mark', 14, 28, ' how to betray Him at an opportune time.', '')
 patch('Mark', 14, 11, 'And he {began} seeking', 'And he {began} seeking how to betray Him at an opportune time.')
+patch('Matthew', 1, 23, ' R18 ', ' ')
 patch('Matthew', 10, 42, ' upon it}', '')
 patch('Psalms', 71, 5, 'O Lord GOD, You are}', 'O Lord GOD, {You are}')
 patch('Lamentations', 2, 2, 'brought them}', 'brought {them}')

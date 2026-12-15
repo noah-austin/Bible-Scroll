@@ -28,7 +28,13 @@ function resolve(ref, where) {
   try {
     const { book } = parseRef(ref);
     const vs = verses(ref);
-    for (const { c, v, t } of vs) ((used[book] ||= {})[c] ||= {})[v] = t;
+    for (const { c, v, t } of vs) {
+      // The source PDF is not a clean NASB 1995: some verses carry older wording or lost lines.
+      // Refuse to publish any verse that shows the tell-tale signs.
+      if (/\b(Thou|Thee|Thy|Thine|hast|wilt|didst)\b/.test(t) || /\b[A-Z]\d+\b/.test(t) || t.split('{').length !== t.split('}').length)
+        throw new Error(`${book} ${c}:${v} looks defective in the source text (from "${ref}") - cite a different verse`);
+      ((used[book] ||= {})[c] ||= {})[v] = t;
+    }
     return { ref, book, verses: vs };
   } catch (e) {
     errors.push(`${where}: ${e.message}`);
