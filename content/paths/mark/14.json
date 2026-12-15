@@ -7,7 +7,7 @@
         {
           "type": "context",
           "title": "The story slows down",
-          "body": "Mark has moved fast, often jumping from scene to scene with \"immediately\". Now the pace slows. Most of chapters 14 and 15 covers about a single day, from the Passover meal on Thursday evening to a burial before sunset on Friday.\n\nIn 1892 the German theologian Martin Kähler described the Gospels as \"passion narratives with extended introductions\". Everything so far has been leading here. Jesus has predicted it three times; now it happens.",
+          "body": "Mark has moved fast, often jumping from scene to scene with \"immediately\". Now the pace slows. Most of chapters 14 and 15 covers about a single day, from the Passover meal on Thursday evening to a burial before sunset on Friday.\n\nIn the 1890s the German theologian Martin Kähler described the Gospels as \"passion narratives with extended introductions\". Everything so far has been leading here. Jesus has predicted it three times; now it happens.",
           "refs": ["Mark 8:31", "Mark 9:31", "Mark 10:33-34"]
         }
       ]
@@ -130,7 +130,7 @@
           "type": "thread",
           "title": "Blood of the covenant",
           "body": "At Mount Sinai, Moses sprinkled sacrificial blood on the people and said, \"Behold the blood of the covenant\". Jesus uses the same phrase of his own blood.\n\n\"Poured out for many\" recalls Isaiah's suffering servant, who \"poured out Himself to death\" and \"bore the sin of many\". Jeremiah had promised a new covenant written on the heart. Jesus presents his death as the sacrifice that makes it.",
-          "refs": ["Exodus 24:8", "Isaiah 53:12", "Jeremiah 31:31-33"]
+          "refs": ["Exodus 24:8", "Isaiah 53:12", "Jeremiah 31:31-33", "Luke 22:20"]
         },
         {
           "type": "word",
@@ -138,7 +138,7 @@
           "term": "eucharisteō",
           "lang": "Greek",
           "gloss": "to give thanks",
-          "body": "Over the cup Jesus \"had given thanks\", translating a form of *eucharisteō*. Early Christians used the related noun *eucharistia*, \"thanksgiving\", for this meal, which is where the name Eucharist comes from.\n\nChristians differ over how to understand \"This is My body\". All of them receive this meal from Jesus' own hands, as his explanation of what his death would mean."
+          "body": "Over the cup Jesus gives thanks; Mark's verb is a form of *eucharisteō*. Early Christians used the related noun *eucharistia*, \"thanksgiving\", for this meal, which is where the name Eucharist comes from.\n\nChristians differ over how to understand \"This is My body\". All of them receive this meal from Jesus' own hands, as his explanation of what his death would mean."
         },
         {
           "type": "thread",
@@ -191,7 +191,7 @@
         {
           "type": "person",
           "title": "Gethsemane",
-          "body": "The name is usually explained as \"oil press\", fitting a place among olive groves. Mark calls it simply \"a place\"; John describes a garden across the Kidron Valley, on the lower slopes of the Mount of Olives.\n\nJesus has prayed alone at night before in Mark, near the start of his ministry and after feeding the five thousand. This third time, he asks his friends to stay awake with him.",
+          "body": "The name is usually explained as \"oil press\", fitting a place among olive groves. Mark calls it simply \"a place\"; John describes a garden across the Kidron Valley, which runs below the Mount of Olives.\n\nJesus has prayed alone at night before in Mark, near the start of his ministry and after feeding the five thousand. This third time, he asks his friends to stay awake with him.",
           "refs": ["John 18:1", "Mark 1:35", "Mark 6:46"]
         }
       ]
