@@ -1,0 +1,183 @@
+{
+  "title": "Mark 7 · Clean from the inside out",
+  "cards": [
+    {
+      "id": "mark-07-01",
+      "slides": [
+        {
+          "type": "story",
+          "title": "Who is clean, and who is in?",
+          "body": "After feeding thousands and walking on the sea, Jesus faces a delegation from Jerusalem over a question of washing.\n\nChapter 7 turns on purity: what makes a person clean or unclean before God. Jesus moves the answer from hands and food to the heart. Then, as if to show what that means, He walks into Gentile territory and meets a Phoenician mother and a deaf man in the Decapolis."
+        }
+      ]
+    },
+    {
+      "id": "mark-07-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:1-5", "title": "Unwashed hands" },
+        {
+          "type": "context",
+          "title": "Not about hygiene",
+          "body": "This washing was a matter of ritual purity, not germs. The Law required priests to wash their hands and feet before serving at the altar. Many Pharisees sought to bring that kind of holiness into ordinary life, treating every meal with priestly care.\n\nThe question is not whether the disciples were dirty, but whether they were keeping the tradition that marked out the faithful.",
+          "refs": ["Exodus 30:19-21"]
+        },
+        {
+          "type": "context",
+          "title": "The tradition of the elders",
+          "body": "The “tradition of the elders” was a body of teaching handed down orally, explaining how to apply the Law in daily life. Much of this kind of teaching was later written down in the Mishnah, around AD 200.\n\nNotice that Mark pauses to explain Jewish customs. He is writing for readers who would not know them, which suggests many of his first readers were Gentiles."
+        }
+      ]
+    },
+    {
+      "id": "mark-07-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:6-13", "title": "God's command or human tradition" },
+        {
+          "type": "word",
+          "title": "Given to God",
+          "term": "korban",
+          "lang": "Hebrew",
+          "gloss": "an offering, something dedicated to God",
+          "body": "*Korban* is the ordinary Hebrew word for an offering brought to God, used throughout Leviticus. Mark keeps the word and explains it for his readers.\n\nJesus' example: a son declares that whatever might have supported his parents is dedicated to God. Now, by tradition, he is bound by his vow, and the parents get nothing. A pious-sounding vow has become a way around the commandment to honor them.",
+          "refs": ["Leviticus 1:2"]
+        },
+        {
+          "type": "thread",
+          "title": "Lips near, heart far",
+          "body": "Jesus quotes Isaiah 29:13, in wording close to the ancient Greek translation of the Old Testament. Isaiah spoke against people whose worship was outward performance while their hearts were elsewhere.\n\nJesus then gives a concrete case. The commandment to honor father and mother, backed by one of the Law's sternest penalties, was being cancelled by a rule people had made.",
+          "refs": ["Isaiah 29:13", "Exodus 20:12", "Exodus 21:17"]
+        }
+      ]
+    },
+    {
+      "id": "mark-07-04",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:14-16", "title": "What really defiles" },
+        {
+          "type": "context",
+          "title": "Why verse 16 is in brackets",
+          "body": "Verse 16 is missing from the earliest and most reliable manuscripts of Mark, including Codex Sinaiticus and Codex Vaticanus. It was most likely added by a copyist who remembered the same saying from Mark 4.\n\nMost modern translations bracket it or put it in a footnote. Nothing about Jesus' teaching changes either way, since He says these words elsewhere in Mark.",
+          "refs": ["Mark 4:9", "Mark 4:23"]
+        }
+      ]
+    },
+    {
+      "id": "mark-07-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:17-23", "title": "Out of the heart" },
+        {
+          "type": "context",
+          "title": "“Thus He declared all foods clean”",
+          "body": "This parenthesis is Mark's comment, not Jesus' words. Mark draws out an implication the first disciples only grasped later.\n\nIn Acts, Peter needs a vision and a voice saying “What God has cleansed, no longer consider unholy” before he understands that food and Gentiles are no longer a barrier. Paul says the same. Early tradition links Mark's Gospel with Peter, who learned this lesson slowly.",
+          "refs": ["Acts 10:13-15", "Romans 14:14"]
+        },
+        {
+          "type": "thread",
+          "title": "The problem is the heart",
+          "body": "Jesus' list of evils does not start with what people do but with “evil thoughts” from the heart. This is the prophets' diagnosis: Jeremiah calls the heart deceitful and desperately sick.\n\nIf defilement comes from within, washing hands cannot fix it. What is needed is what Ezekiel promised: God giving a new heart and a new spirit.",
+          "refs": ["Jeremiah 17:9", "Ezekiel 36:26"]
+        },
+        {
+          "type": "misread",
+          "title": "Purity no longer matters?",
+          "body": "Some take this passage to mean that outward actions don't matter, only inner feelings. But the list Jesus gives is full of actions: theft, murder, adultery, deceit, slander.\n\nHis point is not that holiness is unimportant but that it goes deeper than ritual. The source of sin is inside us, and so its cure must reach there too.",
+          "refs": ["Mark 7:21-23"]
+        }
+      ]
+    },
+    {
+      "id": "mark-07-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "In Jesus' Corban example, what was wrong with the tradition?",
+          "options": [
+            "It required people to give too much to the temple",
+            "It let a religious vow cancel the command to honor one's parents",
+            "It forbade sons from making vows at all",
+            "It was taught by Gentiles, not Jews"
+          ],
+          "answer": 1,
+          "explain": "A man could declare his support for his parents “Corban,” given to God, and then be held to the vow. A human rule had set aside the word of God."
+        }
+      ]
+    },
+    {
+      "id": "mark-07-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:24-30", "title": "Crumbs under the table" },
+        {
+          "type": "person",
+          "title": "A Syrophoenician mother",
+          "body": "Tyre was a wealthy Phoenician port on the Mediterranean coast, north-west of Galilee, outside Jewish territory. Mark calls the woman literally “a Greek,” meaning a Gentile, and “Syrophoenician,” a Phoenician from the Roman province of Syria.\n\nShe is a Gentile, a woman, and the mother of a demon-possessed child, all of which would make her an outsider in the eyes of a Jewish teacher. She comes anyway, and keeps asking."
+        },
+        {
+          "type": "word",
+          "title": "Little dogs",
+          "term": "kynarion",
+          "lang": "Greek",
+          "gloss": "little dog, house dog",
+          "body": "Jesus uses a diminutive form of the word for dog, the kind of dog that might live in a house. Scholars debate whether this softens the image; it remains a hard saying.\n\nThe woman takes His image and works within it: house dogs are under the same table, and they get the crumbs. Jesus answers, literally, “because of this word.” She is commended not for a gesture but for her answer, full of humility and nerve at once."
+        },
+        {
+          "type": "thread",
+          "title": "“Let the children be satisfied first”",
+          "body": "“First” is the key word. Jesus' mission went to Israel first, as Matthew records Him saying. Paul later describes the gospel as “to the Jew first and also to the Greek.”\n\nFirst does not mean only. Jesus has just declared foods clean; now a Gentile receives the children's bread. In Mark 13 He says the gospel must first be preached to all the nations.",
+          "refs": ["Matthew 15:24", "Romans 1:16", "Mark 13:10"]
+        }
+      ]
+    },
+    {
+      "id": "mark-07-08",
+      "slides": [
+        { "type": "passage", "ref": "Mark 7:31-37", "title": "Be opened" },
+        {
+          "type": "context",
+          "title": "A long loop through Gentile land",
+          "body": "From Tyre, Jesus goes north to Sidon, then back down to the Sea of Galilee by way of the Decapolis. It is a long, roundabout route, all through Gentile territory.\n\nThe Decapolis is where the man freed from Legion had gone telling what Jesus did. Now people there bring their friend to Jesus, perhaps because of that testimony, though Mark does not say.",
+          "refs": ["Mark 5:20"]
+        },
+        {
+          "type": "word",
+          "title": "Speaking with difficulty",
+          "term": "mogilalos",
+          "lang": "Greek",
+          "gloss": "speaking with difficulty, unable to speak properly",
+          "body": "This rare word appears only here in the New Testament. In the Greek Old Testament it appears in Isaiah 35:6, where the prophet promises that when God comes to save His people, “the tongue of the mute will shout for joy.”\n\nMark's choice of word quietly points to that promise. The crowd's verdict says it too: He makes the mute speak.",
+          "refs": ["Isaiah 35:5-6"]
+        },
+        {
+          "type": "context",
+          "title": "A healing in sign language",
+          "body": "Jesus takes the man aside and speaks to him through touch: fingers in the ears, saliva on the tongue, a look to heaven. To a man who could not hear, each gesture says what is about to happen. Saliva was also widely thought to have healing power in the ancient world.\n\nThen comes the Aramaic word Mark preserves, *Ephphatha*, “Be opened.”"
+        }
+      ]
+    },
+    {
+      "id": "mark-07-09",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "How does the journey into Gentile territory connect to Jesus' teaching on what defiles?",
+          "options": [
+            "It shows Jesus avoiding the Pharisees' questions",
+            "Having taught that defilement comes from the heart, Jesus brings blessing to Gentiles once seen as unclean",
+            "It shows that Gentiles kept the tradition of the elders more carefully",
+            "Jesus went there to find food that was clean"
+          ],
+          "answer": 1,
+          "explain": "Right after Mark notes that Jesus declared all foods clean, Jesus heals a Gentile woman's daughter and a deaf man in the Decapolis. The barrier of uncleanness no longer keeps them out."
+        }
+      ]
+    },
+    {
+      "id": "mark-07-10",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Jesus said defilement comes from within, out of the heart.\n\nWhat would you ask Him to open, cleanse or change in your own heart today?"
+        }
+      ]
+    }
+  ]
+}

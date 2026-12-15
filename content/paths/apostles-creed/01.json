@@ -1,0 +1,156 @@
+{
+  "title": "What a creed is, and where this one came from",
+  "cards": [
+    {
+      "id": "apostles-creed-01-01",
+      "slides": [
+        {
+          "type": "context",
+          "title": "The Apostles' Creed",
+          "body": "For well over a thousand years, churches in the West have confessed their faith in these words. This path takes them one phrase at a time. Here is the creed in the traditional English of the Book of Common Prayer. It falls into three sections. The first:\n\n**I believe in God the Father Almighty, Maker of heaven and earth:**"
+        },
+        {
+          "type": "context",
+          "title": "The second section",
+          "body": "**And in Jesus Christ his only Son our Lord, who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, dead, and buried: he descended into hell; the third day he rose again from the dead; he ascended into heaven, and sitteth on the right hand of God the Father Almighty; from thence he shall come to judge the quick and the dead.**"
+        },
+        {
+          "type": "context",
+          "title": "The third section",
+          "body": "**I believe in the Holy Ghost; the holy Catholic Church; the Communion of Saints; the Forgiveness of sins; the Resurrection of the body, and the Life everlasting. Amen.**\n\nModern versions usually say *Holy Spirit* and *the living and the dead*, and many say *he descended to the dead*. Each phrase gets its own cards in this path."
+        },
+        {
+          "type": "context",
+          "title": "Built on three names",
+          "body": "The three sections follow the Father, the Son and the Holy Spirit, the name into which Jesus sent his followers to baptise. That shape is no accident. As later cards show, the creed grew out of the questions put to new believers at their baptism, one question for each person of the Trinity.",
+          "refs": ["Matthew 28:19"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "What a creed is",
+          "body": "*Creed* comes from the Latin *credo*, \"I believe\", the creed's first word. A creed is a short summary of what Christians hold, meant to be learned by heart and said aloud together. It is not a substitute for Scripture but an outline of its main storyline, so that a new believer can hold the whole in view.",
+          "refs": ["Jude 1:3", "2 Timothy 1:13"]
+        },
+        {
+          "type": "thread",
+          "title": "Creeds inside the Bible",
+          "body": "Israel already had a one-sentence confession, the Shema, still prayed by Jews morning and evening: the LORD is one. Paul takes that confession and opens it out to include Jesus: one God, the Father, and one Lord, Jesus Christ. Elsewhere he hands on a summary of the gospel he calls \"of first importance\". The creed stands in that line.",
+          "refs": ["Deuteronomy 6:4-5", "1 Corinthians 8:6", "1 Corinthians 15:3-5", "Romans 10:9"]
+        },
+        {
+          "type": "objection",
+          "title": "\"Creeds are man-made. Why not just the Bible?\"",
+          "body": "A fair worry, since a summary can drift from its source. But every line of this creed is drawn from Scripture, and churches that use it test it by Scripture, not the reverse. Traditions differ on how much authority to give creeds. What they share is the conviction that a faith handed down needs a common, memorable outline, which the New Testament itself began to supply."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-03",
+      "slides": [
+        {
+          "type": "history",
+          "title": "Twelve apostles, twelve phrases?",
+          "body": "The name *Apostles' Creed* first appears around 390, in a letter from a church synod at Milan. Around 404, Rufinus of Aquileia wrote a commentary on the creed and passed on a tradition that the apostles composed it together before parting to preach. Later retellings went further and assigned one phrase to each apostle. The medieval West largely believed it."
+        },
+        {
+          "type": "history",
+          "title": "The legend questioned",
+          "body": "In 1438, at a council meant to reunite the Eastern and Western churches, Greek delegates said they did not have or use this creed. Not long after, the Italian scholar Lorenzo Valla argued that the apostles could not have written it. Historians today agree it was not composed by the twelve. Its claim is a different one: that it faithfully passes on what the apostles taught."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-04",
+      "slides": [
+        {
+          "type": "history",
+          "title": "Questions at the water",
+          "body": "The creed's real roots are in baptism. In the early church a person being baptised was asked three questions: Do you believe in God the Father almighty? In Christ Jesus? In the Holy Spirit? A third-century church order known as the *Apostolic Tradition* records questions like these; its author and exact date are debated. Over time the answers became a set statement."
+        },
+        {
+          "type": "history",
+          "title": "The Old Roman Symbol",
+          "body": "By the 300s the church at Rome had a fixed baptismal creed, now called the Old Roman Symbol. It survives in Greek in a letter of Marcellus of Ancyra (c. 340) and can be reconstructed in Latin from Rufinus's commentary. It is close to today's creed but shorter. It lacks, among other things, *Maker of heaven and earth*, *he descended into hell* and *the communion of saints*."
+        },
+        {
+          "type": "word",
+          "title": "Why call it a symbol?",
+          "term": "symbolon",
+          "lang": "Greek",
+          "gloss": "token, sign of recognition",
+          "body": "Latin writers called the creed the *symbolum*, from Greek *symbolon*, a token used to prove identity, such as one half of a broken object matched against the other. Why the name was first chosen is uncertain. Rufinus explained it partly as a sign by which true believers could be recognised, like a password."
+        },
+        {
+          "type": "history",
+          "title": "The final wording",
+          "body": "Local churches added phrases over the following centuries. The wording used today first appears complete in the early 700s, in a handbook for preachers by Pirminius, a missionary monk in the upper Rhine region. Promoted under Charlemagne and his successors, this form spread across the Western church and in time became its standard baptismal creed."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-05",
+      "slides": [
+        {
+          "type": "history",
+          "title": "Before the creed: the rule of faith",
+          "body": "Long before the creed had fixed wording, second-century writers summarised the faith in what they called the \"rule of faith\". Irenaeus, bishop of Lyon, set one down around 180 while answering teachers who claimed a secret knowledge hidden from ordinary believers. His point was that the faith is public, shared by churches everywhere, and its outline is strikingly close to the later creed."
+        },
+        {
+          "type": "quote",
+          "text": "The Church, though dispersed throughout the whole world, even to the ends of the earth, has received from the apostles and their disciples this faith: [She believes] in one God, the Father Almighty, Maker of heaven, and earth, and the sea, and all things that are in them; and in one Christ Jesus, the Son of God, who became incarnate for our salvation; and in the Holy Spirit...",
+          "author": "Irenaeus of Lyon",
+          "work": "Against Heresies",
+          "location": "Book 1, chapter 10, section 1",
+          "year": "c. 180",
+          "body": "From the Ante-Nicene Fathers translation. Notice the same three-part shape as the creed."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-06",
+      "slides": [
+        {
+          "type": "history",
+          "title": "Who says this creed?",
+          "body": "The Apostles' Creed belongs to the Western church. Roman Catholics, Anglicans, Lutherans, Reformed, Methodists and many other Protestants use it, often at baptism and in daily prayer. The Eastern Orthodox churches hold the same faith but never adopted this creed for worship. The creed Eastern and Western churches share is the Nicene Creed."
+        },
+        {
+          "type": "context",
+          "title": "Apostles' and Nicene compared",
+          "body": "The Nicene Creed, from the councils of Nicaea (325) and Constantinople (381), has the same three sections but says much more about who Jesus is: \"true God from true God\". Those additions answered a fierce fourth-century debate about whether the Son is fully God. The Apostles' Creed, with older roots, is simpler: a baptismal summary rather than a council's defence."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-07",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Where did the Apostles' Creed actually grow from?",
+          "options": [
+            "A meeting of the twelve apostles before they parted",
+            "Questions asked of new believers at baptism",
+            "The Council of Nicaea in 325",
+            "The Reformation catechisms of the 1500s"
+          ],
+          "answer": 1,
+          "explain": "The legend of the twelve apostles each adding a phrase is late. The creed developed from three-part baptismal questions, through Rome's baptismal creed (the Old Roman Symbol), into the wording fixed by the 700s."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-01-08",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Read the creed through once, slowly. Which line comes easily to you, and which one do you find yourself hesitating over? Keep both in mind as you go through this path."
+        }
+      ]
+    }
+  ]
+}

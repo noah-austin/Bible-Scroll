@@ -1,0 +1,143 @@
+{
+  "title": "Jesus Christ: his only Son, our Lord, born of Mary",
+  "cards": [
+    {
+      "id": "apostles-creed-03-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "And in Jesus Christ",
+          "body": "*Jesus* is his given name, the Greek form of the Hebrew *Yeshua* or Joshua, which means \"the LORD saves\". The angel tells Joseph the reason for it: he will save his people from their sins. *Christ* is not a surname but a title. To say \"Jesus Christ\" is already a claim: this man from Nazareth is the promised king.",
+          "refs": ["Matthew 1:21", "Matthew 16:16", "John 20:31"]
+        },
+        {
+          "type": "word",
+          "title": "The anointed one",
+          "term": "christos",
+          "lang": "Greek",
+          "gloss": "anointed one",
+          "body": "Greek *christos* translates the Hebrew *mashiach*, the source of our word *Messiah*. In Israel, kings and priests were anointed with oil to set them apart for their office. John's Gospel twice gives the Hebrew-derived word and explains it for Greek readers.",
+          "refs": ["John 1:41", "John 4:25"]
+        },
+        {
+          "type": "thread",
+          "title": "The king God promised",
+          "body": "Samuel anointed David with oil, and the Spirit came upon him. God then promised David a descendant whose throne would last forever. Psalm 2 calls that king the LORD's anointed. Isaiah speaks of one anointed by the Spirit to bring good news to the poor, and in Nazareth Jesus reads that passage and says it is fulfilled today.",
+          "refs": ["1 Samuel 16:13", "2 Samuel 7:12-16", "Psalms 2:2", "Luke 4:16-21"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "His only Son",
+          "body": "Jesus is God's Son in a way no one else is. Believers become children of God by adoption; he is the Son by nature, sharing the Father's life from eternity. At his baptism the Father calls him \"My beloved Son\". John says the Word who was with God, and was God, became flesh.",
+          "refs": ["John 1:1-3", "John 1:14", "Mark 1:11", "Hebrews 1:1-3"]
+        },
+        {
+          "type": "word",
+          "title": "Only begotten, or one of a kind?",
+          "term": "monogenēs",
+          "lang": "Greek",
+          "gloss": "only, unique; traditionally \"only begotten\"",
+          "body": "John calls Jesus the *monogenēs* Son. Older translations, including the NASB, render it \"only begotten\". Many scholars argue it means \"unique, one of a kind\", noting that Hebrews uses it of Isaac, who was not Abraham's only child. Others defend the older sense. Either way, the point stands: no one else is God's Son as Jesus is.",
+          "refs": ["John 3:16", "Hebrews 11:17"]
+        },
+        {
+          "type": "history",
+          "title": "Nicaea, 325",
+          "body": "In the early 300s Arius, a priest in Alexandria, taught that the Son was the first and greatest of God's creatures. His followers' slogan was \"there was when he was not\". The Council of Nicaea in 325 rejected this, confessing the Son to be *homoousios*, \"of one substance\", with the Father. It spelled out what \"only Son\" had meant all along."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Our Lord",
+          "body": "\"Jesus is Lord\" was the earliest Christian confession. In the Greek Old Testament, *Kyrios*, Lord, stood in place of God's own name. So when Paul applies to Jesus the prophet's words about calling on the name of the LORD, or says every knee will bow to him, he puts Jesus where Israel put God alone.",
+          "refs": ["Romans 10:9-13", "Philippians 2:9-11", "1 Corinthians 12:3", "Joel 2:32"]
+        },
+        {
+          "type": "history",
+          "title": "Christ or Caesar",
+          "body": "Around 155, the aged bishop Polycarp of Smyrna was arrested. According to the account of his martyrdom, an official urged him: what harm is there in calling Caesar Lord and offering incense, to save your life? Polycarp refused and was burned. To confess Jesus as Lord was to name someone above the emperor."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-04",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Conceived by the Holy Spirit, born of Mary",
+          "body": "Jesus had no human father. Mary conceived him by the power of the Holy Spirit while still a virgin. Matthew and Luke tell it independently, Matthew from Joseph's side and Luke from Mary's. The two phrases belong together: he came from God, and he was truly born of a woman, like every one of us.",
+          "refs": ["Matthew 1:18-25", "Luke 1:26-38", "Galatians 4:4"]
+        },
+        {
+          "type": "word",
+          "title": "Isaiah's sign",
+          "term": "almah",
+          "lang": "Hebrew",
+          "gloss": "young woman, maiden",
+          "body": "Matthew quotes Isaiah 7:14 from the Greek translation, which reads *parthenos*, \"virgin\". The Hebrew word, *'almah*, means a young woman of marriageable age and does not by itself specify virginity. Interpreters differ on how Isaiah's sign applied in his own day. Matthew reads it as reaching its full meaning in Jesus, God with us.",
+          "refs": ["Isaiah 7:14", "Matthew 1:22-23"]
+        },
+        {
+          "type": "objection",
+          "title": "\"Virgin births are borrowed from pagan myths\"",
+          "body": "The usual parallels are stories of gods physically fathering children with women, as Zeus does in Greek myth. Matthew and Luke describe something different: no divine intercourse, simply the creative power of the Spirit. Their accounts are thoroughly Jewish in setting and tone, and restrained. Joseph's first reaction shows that the people involved knew perfectly well how babies are made.",
+          "refs": ["Matthew 1:18-20", "Luke 1:34-35"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-05",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Fully God and fully human",
+          "body": "Put together, the creed's phrases say one thing: Jesus is truly God and truly human. He is the only Son and Lord; he was also born, grew, hungered, was tempted and died. In him all the fullness of Deity dwells in bodily form, and yet he can sympathise with our weaknesses.",
+          "refs": ["John 1:14", "Philippians 2:5-8", "Colossians 2:9", "Hebrews 2:14-17", "Hebrews 4:15"]
+        },
+        {
+          "type": "history",
+          "title": "Chalcedon, 451",
+          "body": "The Council of Chalcedon in 451 gave the classic formula: Christ is one person in two natures, divine and human, \"without confusion, without change, without division, without separation\". It did not explain the mystery; it fenced it. Some ancient churches, including the Coptic and Armenian, rejected its wording, though modern dialogues have found deep agreement."
+        },
+        {
+          "type": "quote",
+          "text": "For He was made man that we might be made God; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+          "author": "Athanasius of Alexandria",
+          "work": "On the Incarnation",
+          "location": "Section 54",
+          "body": "Athanasius later defended Nicaea for decades. By \"made God\" he means sharing in God's life and immortality, not becoming God by nature."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What does the title \"Christ\" mean?",
+          "options": ["It was Jesus's family name", "Anointed one", "Born of a virgin", "Ruler of all"],
+          "answer": 1,
+          "explain": "Greek christos translates Hebrew mashiach, Messiah: the anointed one. Israel's kings and priests were anointed with oil, and God promised David a descendant who would reign forever."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-03-07",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "The creed calls Jesus \"our Lord\". Is there any part of your life you would rather he were not Lord over? Name it honestly before God."
+        }
+      ]
+    }
+  ]
+}

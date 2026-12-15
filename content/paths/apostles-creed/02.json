@@ -1,0 +1,137 @@
+{
+  "title": "God the Father Almighty, Maker of heaven and earth",
+  "cards": [
+    {
+      "id": "apostles-creed-02-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "I believe in God",
+          "body": "The creed begins with trust, not argument. Faith in Scripture is not a leap in the dark but reliance on someone who has shown himself faithful. Hebrews puts it simply: whoever comes to God must believe that he exists and that he rewards those who seek him. Everything else in the creed hangs on this first act of trust.",
+          "refs": ["Hebrews 11:1", "Hebrews 11:6"]
+        },
+        {
+          "type": "word",
+          "title": "Believing in, not just believing that",
+          "term": "pistis",
+          "lang": "Greek",
+          "gloss": "faith, trust; faithfulness",
+          "body": "The New Testament word for faith, *pistis*, covers trust, confidence and faithfulness. The creed says \"I believe *in*\", which is more than agreeing that a fact is true. James points out that even the demons believe God is one, and shudder. Believing in God means leaning your weight on him.",
+          "refs": ["James 2:19"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "God the Father",
+          "body": "Christians call God *Father* first because of Jesus. God is eternally the Father of the Son, and Jesus taught his disciples to pray \"Our Father\". Through Christ, believers are adopted into that relationship, and the Spirit within them cries out, \"Abba! Father!\" The creed's first title for God is a family word.",
+          "refs": ["Matthew 6:9", "John 20:17", "Romans 8:15", "Galatians 4:4-6"]
+        },
+        {
+          "type": "thread",
+          "title": "Father in the Old Testament",
+          "body": "The idea is not new with Jesus. God calls Israel \"My son, My firstborn\" when he confronts Pharaoh. Moses reminds the people that the LORD is the Father who made them, and Isaiah prays, \"You are our Father\". What Jesus adds is intimacy: he speaks to God as Father constantly, and invites his followers to do the same.",
+          "refs": ["Exodus 4:22", "Deuteronomy 32:6", "Isaiah 63:16", "Hosea 11:1"]
+        },
+        {
+          "type": "objection",
+          "title": "\"Calling God Father makes God male\"",
+          "body": "Scripture does not give God a sex. Jesus says God is spirit, and the prophets also compare God's care to a mother comforting her child or a woman who cannot forget her nursing baby. *Father* is not a claim about biology. It is the name Jesus himself used and taught, and it describes a relationship: origin, care, and belonging.",
+          "refs": ["John 4:24", "Isaiah 66:13", "Isaiah 49:15"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Almighty",
+          "body": "*Almighty* means that nothing can defeat God's purposes. He does not depend on anything outside himself, and nothing is too difficult for him. This is not power for its own sake: the same God who is called Almighty in Genesis makes promises to Abraham, and in Revelation he is worshipped for keeping them.",
+          "refs": ["Genesis 17:1", "Jeremiah 32:17", "Luke 1:37", "Revelation 4:8"]
+        },
+        {
+          "type": "word",
+          "title": "Ruler of all",
+          "term": "pantokratōr",
+          "lang": "Greek",
+          "gloss": "almighty, ruler of all",
+          "body": "Greek forms of the creed use *pantokratōr*, \"ruler of all\". The Greek Old Testament often used it to translate \"LORD of hosts\". In the New Testament it appears nine times in Revelation and once in 2 Corinthians. It points less to raw strength than to God's rule over everything that happens.",
+          "refs": ["2 Corinthians 6:18", "Revelation 19:6"]
+        },
+        {
+          "type": "objection",
+          "title": "\"If God is almighty, why is there evil?\"",
+          "body": "This is the hardest question the creed faces, and the creed does not pretend to explain it away. What it offers is a story. The almighty Father sends his Son, who \"suffered under Pontius Pilate\", into the worst of human pain. And the same Almighty promises a day when death, mourning and pain will be no more.",
+          "refs": ["Romans 8:18-21", "Revelation 21:4"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-04",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Maker of heaven and earth",
+          "body": "God made everything that exists other than himself. \"Heaven and earth\" is the Bible's way of saying *all of it*, seen and unseen. Creation is good, depends on God at every moment, and is not itself divine. The creed says *that* God made the world, not *how* or *when*; Christians differ on those questions.",
+          "refs": ["Genesis 1:1", "Colossians 1:16-17", "Hebrews 11:3", "Revelation 4:11"]
+        },
+        {
+          "type": "history",
+          "title": "One God, not two",
+          "body": "This phrase was not in the old Roman creed, but the belief behind it was fought for early. Around 140 Marcion taught that the Creator God of the Old Testament was a lesser being than the Father of Jesus. Other teachers called the material world a mistake. Irenaeus's rule of faith opened by naming the Father as Maker of heaven and earth."
+        },
+        {
+          "type": "thread",
+          "title": "Creation and new creation",
+          "body": "The Bible opens with God creating the heavens and the earth. John's Gospel opens with the same words, \"In the beginning\", and says all things came into being through the Word. Revelation closes with a new heaven and a new earth. The Maker does not abandon what he made; he renews it.",
+          "refs": ["Genesis 1:1", "John 1:1-3", "Revelation 21:1-5"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-05",
+      "slides": [
+        {
+          "type": "quote",
+          "text": "I believe that God has made me and all creatures; that He has given me my body and soul, eyes, ears, and all my members, my reason and all my senses, and still preserves them.",
+          "author": "Martin Luther",
+          "work": "Small Catechism",
+          "location": "The Creed, First Article",
+          "year": "1529",
+          "body": "Luther wrote the Small Catechism for households to learn the faith. He makes the first article personal: not only the world, but me."
+        },
+        {
+          "type": "doctrine",
+          "title": "The Maker still keeps",
+          "body": "God is not a clockmaker who built the world and walked away. Scripture describes the Son as upholding all things by his word, and the Father as feeding the birds. Paul told the philosophers of Athens that in God \"we live and move and exist\". Theologians call this ongoing care *providence*.",
+          "refs": ["Hebrews 1:3", "Matthew 6:26", "Acts 17:24-28"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Who taught, around 140, that the Creator God of the Old Testament was a lesser being than the Father of Jesus?",
+          "options": ["Irenaeus", "Marcion", "Rufinus", "Luther"],
+          "answer": 1,
+          "explain": "Marcion separated the Creator from the Father of Jesus. Irenaeus answered that the one God, the Father Almighty, is the Maker of heaven and earth, which the creed's first section now states outright."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-02-07",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Look at something near you that you did not make: your hand, the light, the air you are breathing. Take a moment to thank the Maker of heaven and earth for one specific thing."
+        }
+      ]
+    }
+  ]
+}

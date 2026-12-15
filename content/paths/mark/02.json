@@ -1,0 +1,182 @@
+{
+  "title": "Mark 2 · New wine",
+  "cards": [
+    {
+      "id": "mark-02-01",
+      "slides": [
+        {
+          "type": "context",
+          "title": "Five clashes in a row",
+          "body": "Chapter 1 was all amazement. Now Mark gathers five conflict stories, running from 2:1 to 3:6: over forgiving sins, eating with sinners, fasting, and two disputes about the Sabbath.\n\nEach one ends with a saying of Jesus that reveals who he is. The series closes with his opponents plotting to destroy him. Within two chapters, the shadow of the cross has appeared.",
+          "refs": ["Mark 3:6"]
+        },
+        {
+          "type": "person",
+          "title": "Scribes and Pharisees",
+          "body": "Scribes were trained experts in the Law of Moses, people who could read, copy and interpret it. Pharisees were a devout movement devoted to careful obedience, including the traditions of the elders.\n\nThe groups overlapped: Mark speaks of “the scribes of the Pharisees.” They were widely respected. Their questions in these chapters come from serious concern for God's Law, which is what makes the clashes sharp.",
+          "refs": ["Mark 7:3-5"]
+        }
+      ]
+    },
+    {
+      "id": "mark-02-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 2:1-5", "title": "Through the roof" },
+        {
+          "type": "context",
+          "title": "How do you dig through a roof?",
+          "body": "Ordinary houses in Galilean villages usually had flat roofs: wooden beams covered with branches and a thick layer of packed mud or clay, often reached by an outside stair.\n\nSo the four friends really could dig a hole, though not without a mess falling on the crowd below. Mark's word “dug” fits that kind of roof exactly."
+        },
+        {
+          "type": "word",
+          "title": "Son",
+          "term": "teknon",
+          "lang": "Greek",
+          "gloss": "child",
+          "body": "Jesus's first word to the paralysed man is *teknon*, literally “child,” an affectionate way of addressing someone. The NASB renders it “Son.”\n\nBefore any healing, and before any debate, the man is spoken to as family. Jesus will use the same tender word to his disciples later in Mark.",
+          "refs": ["Mark 10:24"]
+        },
+        {
+          "type": "misread",
+          "title": "Was his paralysis a punishment?",
+          "body": "Because Jesus speaks of sins first, some assume the man's condition was caused by his sin. Mark doesn't say that. Elsewhere Jesus explicitly rejects the idea that suffering always points to a particular person's sin.\n\nThe point is about priority, not cause. Jesus addresses the man's deepest need first, and in doing so raises the question of who he is.",
+          "refs": ["John 9:1-3", "Luke 13:1-5"]
+        }
+      ]
+    },
+    {
+      "id": "mark-02-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 2:6-12", "title": "Who can forgive sins?" },
+        {
+          "type": "thread",
+          "title": "The scribes were right",
+          "body": "“Who can forgive sins but God alone?” The scribes' theology is sound. In Scripture, God is the one who blots out transgressions, and Psalm 103 places forgiveness and healing side by side as his benefits.\n\nJesus doesn't dispute their premise. He forgives, then heals, in front of them. The question is not whether only God forgives, but who is standing in the room.",
+          "refs": ["Isaiah 43:25", "Psalms 103:2-3"]
+        },
+        {
+          "type": "thread",
+          "title": "The Son of Man",
+          "body": "This is Mark's first use of “Son of Man,” the title Jesus uses for himself more than any other. It can simply mean “a human being,” but it also recalls Daniel's vision of one like a son of man who comes before God and receives everlasting authority.\n\nHere that figure claims authority on earth to forgive sins.",
+          "refs": ["Daniel 7:13-14"]
+        },
+        {
+          "type": "context",
+          "title": "Which is easier?",
+          "body": "Saying “your sins are forgiven” is easy in one sense: no one can check whether it worked. Saying “get up and walk” can be tested on the spot.\n\nJesus does the visible thing so they may know the invisible thing is real. The healing is presented as evidence, offered to the very people who doubt him."
+        }
+      ]
+    },
+    {
+      "id": "mark-02-04",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What did Jesus say the healing of the paralysed man was meant to show?",
+          "options": [
+            "That the man's faith was strong enough",
+            "That the scribes had misunderstood the Law",
+            "That the Son of Man has authority on earth to forgive sins",
+            "That the house in Capernaum was too small for the crowds"
+          ],
+          "answer": 2,
+          "explain": "Jesus healed the man “so that you may know” his forgiveness was real. The visible healing backs the invisible claim."
+        }
+      ]
+    },
+    {
+      "id": "mark-02-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 2:13-17", "title": "Dinner with tax collectors" },
+        {
+          "type": "context",
+          "title": "Why tax collectors were hated",
+          "body": "Under Herod Antipas, the collection of tolls and customs in Galilee was typically contracted out. Capernaum lay near the border with his half-brother Philip's territory, so goods passing through could be taxed.\n\nCollectors profited from what they could charge above the required amount, and many were seen as greedy collaborators. Sharing a meal signalled acceptance, which is why Jesus's dinner guests caused offence.",
+          "refs": ["Luke 3:12-13", "Luke 19:8"]
+        },
+        {
+          "type": "person",
+          "title": "Levi, also called Matthew",
+          "body": "Matthew's Gospel tells this same call story but names the man Matthew, and Matthew appears in Mark's list of the Twelve. So Christians have long identified Levi with Matthew.\n\nA man with a booth on a busy road had real income to lose. Peter and Andrew could, in principle, go back to fishing. Levi's step away from his booth was much harder to undo.",
+          "refs": ["Matthew 9:9", "Mark 3:18"]
+        }
+      ]
+    },
+    {
+      "id": "mark-02-06",
+      "slides": [
+        { "type": "passage", "ref": "Mark 2:18-22", "title": "The bridegroom is here" },
+        {
+          "type": "context",
+          "title": "Who fasted, and when",
+          "body": "The Law required only one annual fast, on the Day of Atonement. Devout groups added more: the Pharisee in one of Jesus's parables boasts of fasting twice a week.\n\nFasting expressed mourning, repentance, and longing for God to act. That is why Jesus's answer is so pointed. His disciples aren't fasting because what Israel longed for has arrived.",
+          "refs": ["Leviticus 16:29-31", "Luke 18:12"]
+        },
+        {
+          "type": "thread",
+          "title": "God as the bridegroom",
+          "body": "The prophets pictured God as Israel's bridegroom, rejoicing over his people and promising to betroth them to himself forever.\n\nJesus casts himself in that role. Then comes the first hint of his death in Mark: the bridegroom will be “taken away.” A wedding feast now, mourning later, and the reason for both is his presence.",
+          "refs": ["Isaiah 62:5", "Hosea 2:19-20", "Mark 2:20"]
+        },
+        {
+          "type": "context",
+          "title": "Patches and wineskins",
+          "body": "New cloth hasn't shrunk yet; sewn onto an old garment, it pulls and tears the hole wider. New wine kept fermenting and stretched its container; an old leather skin, already stretched and stiff, would split.\n\nBoth pictures say the same thing. What Jesus brings can't simply be added onto existing religious habits. It needs new forms that can hold it."
+        }
+      ]
+    },
+    {
+      "id": "mark-02-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 2:23-28", "title": "Lord of the Sabbath" },
+        {
+          "type": "context",
+          "title": "Picking grain was allowed",
+          "body": "The Law let a hungry traveller pluck heads of grain by hand from a neighbour's field. The issue was the day. Harvesting was work, and the Law required rest even in harvest season.\n\nLater Jewish teaching, recorded in the Mishnah, listed reaping among thirty-nine categories of forbidden Sabbath work. The disciples' snack looked like harvesting.",
+          "refs": ["Deuteronomy 23:25", "Exodus 34:21"]
+        },
+        {
+          "type": "thread",
+          "title": "David and the holy bread",
+          "body": "Jesus points to David, on the run from Saul, eating the bread of the Presence reserved for priests. Scripture records it without condemning him.\n\nIn 1 Samuel the priest is Ahimelech, and his son Abiathar later became the better-known high priest. A common suggestion is that Mark's phrase refers to the section of Scripture associated with Abiathar, much as Mark 12:26 refers to the “passage about the burning bush.”",
+          "refs": ["1 Samuel 21:1-6", "Leviticus 24:5-9", "Mark 12:26"]
+        },
+        {
+          "type": "word",
+          "title": "The day of ceasing",
+          "term": "shabbat",
+          "lang": "Hebrew",
+          "gloss": "Sabbath, day of rest; related to a verb meaning to cease or rest",
+          "body": "The Sabbath goes back to creation, when God ceased from his work on the seventh day and blessed it. In the Ten Commandments it becomes a gift of rest for everyone, servants and animals included.\n\nSo when Jesus says the Sabbath was made for man, he is not loosening God's law but restoring its purpose. Then he claims to be its Lord.",
+          "refs": ["Genesis 2:2-3", "Exodus 20:8-11"]
+        }
+      ]
+    },
+    {
+      "id": "mark-02-08",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why did Jesus say his disciples were not fasting?",
+          "options": [
+            "Fasting was no longer part of God's law",
+            "Wedding guests don't fast while the bridegroom is with them",
+            "They were too busy travelling to fast",
+            "Only priests were required to fast"
+          ],
+          "answer": 1,
+          "explain": "Fasting expressed mourning and longing. With Jesus present, it was a time for celebration, though he warned that days of fasting would come when he was taken away."
+        }
+      ]
+    },
+    {
+      "id": "mark-02-09",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Four friends carried a man, dug through a roof, and lowered him to Jesus. Who might you carry to Jesus today, in prayer or in practical care?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "Contradictions, and evidence outside the Bible",
+  "cards": [
+    {
+      "id": "can-we-trust-the-gospels-05-01",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "The Gospels can't even agree on the empty tomb",
+          "body": "Mark has a young man at the tomb, Matthew an angel, Luke two men, John two angels. If the writers can't agree on that, why trust the rest?\n\nThe differences are real, and readers should see them. But mentioning one figure does not deny a second, and later in Luke the women's report is called 'a vision of angels'. All four agree on the core: women went early, found the tomb empty and were told Jesus was alive.",
+          "refs": ["Mark 16:5", "Matthew 28:2", "Luke 24:4", "Luke 24:23", "John 20:12"]
+        },
+        {
+          "type": "context",
+          "title": "What independent witnesses look like",
+          "body": "When several accounts agree word for word on every detail, historians suspect copying or collusion. Accounts that agree on the main events but differ in what they include are typical of independent testimony.\n\nAncient biographers also felt free to abbreviate and compress. In Matthew a synagogue official says his daughter 'has just died'; in Mark, Jairus says she is 'at the point of death', and news of her death arrives later. Matthew tells it in shorter form.",
+          "refs": ["Matthew 9:18", "Mark 5:23"]
+        },
+        {
+          "type": "context",
+          "title": "Harder cases",
+          "body": "Some differences are harder. John places Jesus clearing the temple near the start of his ministry; the other three place it in the final week. John seems to set the crucifixion before the Passover meal; Mark seems to set the Last Supper as that meal. The genealogies in Matthew and Luke differ.\n\nThere are proposed solutions, some persuasive, some strained. Christians differ on how much harmonising is needed, and honesty means admitting what remains unresolved.",
+          "refs": ["John 2:13-16", "Mark 11:15", "John 18:28", "Mark 14:12"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-02",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Luke dates Jesus' birth to the wrong census",
+          "body": "This is a genuine difficulty. Luke links Jesus' birth to a census held while Quirinius was governor of Syria. Matthew and Luke both place the birth in the days of King Herod, who most scholars think died in 4 BC.\n\nBut Josephus records Quirinius governing Syria and taking a census of Judea in AD 6, roughly a decade after Herod's death.",
+          "refs": ["Luke 2:1-2", "Luke 1:5", "Matthew 2:1"]
+        },
+        {
+          "type": "context",
+          "title": "Proposed answers, and an honest verdict",
+          "body": "Several solutions have been offered. Some read Luke's Greek as 'the census before Quirinius was governor'. Others suggest an earlier registration under Augustus, or an earlier official role for Quirinius. None has won general agreement.\n\nLuke is careful with officials elsewhere, dating John the Baptist's ministry by a string of named rulers and high priests. That earns him a hearing. But this remains an open question, and it is better to say so than to pretend otherwise.",
+          "refs": ["Luke 3:1-2"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-03",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Why do Roman writers barely mention Jesus?",
+          "body": "From Rome's point of view, Jesus was a teacher in a minor province, executed as a criminal. Roman historians wrote about emperors, wars and senators. We should not expect much.\n\nYet within about a century, several non-Christian writers refer to him or his followers. The most important Roman is Tacitus, writing around AD 116 about the fire of Rome under Nero, which Nero blamed on Christians."
+        },
+        {
+          "type": "quote",
+          "text": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus.",
+          "author": "Tacitus",
+          "work": "Annals",
+          "location": "15.44",
+          "year": "c. 116",
+          "body": "Tacitus despised Christianity, calling it a 'mischievous superstition' in the same passage, so he had no reason to invent this."
+        },
+        {
+          "type": "history",
+          "title": "Pliny, and Pilate in stone",
+          "body": "Around AD 112, Pliny the Younger, governing Bithynia in Asia Minor, wrote to the emperor Trajan asking how to handle Christians (*Letters* 10.96). He reports that they met before dawn on a fixed day and sang a hymn to Christ as to a god.\n\nIn 1961 a stone found at Caesarea named Pontius Pilate as prefect of Judea, confirming his office from outside the literary sources."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-04",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "The Josephus passage on Jesus is a forgery",
+          "body": "Partly, yes. The Jewish historian Josephus finished his *Antiquities* around AD 93. In book 18 there is a paragraph about Jesus, the 'Testimonium', which in its present form says things a non-Christian Jew would hardly write, such as that Jesus was the Messiah.\n\nMost scholars conclude that Christian copyists added to it. Many, though not all, think Josephus wrote a shorter, neutral original mentioning Jesus and his execution under Pilate."
+        },
+        {
+          "type": "quote",
+          "text": "...he assembled the sanhedrim of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others...",
+          "author": "Flavius Josephus",
+          "work": "Antiquities of the Jews (trans. William Whiston)",
+          "location": "20.200",
+          "year": "c. 93",
+          "body": "This second, passing reference, to the high priest Ananus executing James in AD 62, is accepted as authentic by most scholars."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-05",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Of course they made their hero look good",
+          "body": "If the Gospel writers were polishing a legend, they did a strange job. They report that Jesus was baptised by John, which could suggest he needed repentance. They say that in his home town he 'could do no miracle there' except heal a few sick people, that his family thought he had lost his senses, and that on the cross he cried out asking why God had forsaken him.\n\nThese are details a careful inventor would leave out.",
+          "refs": ["Mark 1:9", "Mark 6:5", "Mark 3:21", "Mark 15:34"]
+        },
+        {
+          "type": "context",
+          "title": "Unflattering witnesses",
+          "body": "The disciples come off badly: slow to understand, scattering at the arrest, and Peter, later their leader, denying Jesus three times. The first witnesses of the empty tomb are women, whose testimony carried less weight in that culture, and even the apostles at first call their report nonsense.\n\nHistorians call this the criterion of embarrassment. It suggests a story was too well known to drop, though not, on its own, that it is true.",
+          "refs": ["Mark 14:66-72", "Luke 24:10-11"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-06",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "History can never prove a resurrection",
+          "body": "That is a fair point, and Christians should grant much of it. History can show with good confidence that Jesus lived, taught, gathered followers and was crucified under Pontius Pilate, and that his followers soon proclaimed he had risen and held to that claim under pressure.\n\nWhether God raised him from the dead is a question history can sharpen but not settle on its own."
+        },
+        {
+          "type": "doctrine",
+          "title": "Faith built on testimony",
+          "body": "Christian faith is not a leap away from evidence. It is trust in testimony, the same kind of trust we place in any witness we have good reason to believe. Luke wrote so that his reader might know the exact truth. Paul staked everything on the resurrection having actually happened.\n\nThe church confesses that Jesus 'rose again from the dead'. The evidence brings a person to that claim; trust is what crosses it.",
+          "refs": ["Luke 1:4", "1 Corinthians 15:14", "1 Corinthians 15:17"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-07",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Which reference in Josephus do most scholars accept as authentic without Christian additions?",
+          "options": [
+            "The full paragraph about Jesus in book 18",
+            "The passing mention of James, 'the brother of Jesus, who was called Christ', in book 20",
+            "His account of Jesus' resurrection appearances",
+            "His list of the twelve apostles"
+          ],
+          "answer": 1,
+          "explain": "The paragraph in book 18 was expanded by Christian copyists. The note in book 20 about the execution of James in AD 62 is widely accepted as Josephus' own."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-05-08",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "After weighing the evidence, where do you find yourself: convinced, unsure, or still doubtful? What one question would you most want answered next?"
+        }
+      ]
+    }
+  ]
+}

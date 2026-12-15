@@ -1,0 +1,120 @@
+{
+  "title": "Who decided which Gospels?",
+  "cards": [
+    {
+      "id": "can-we-trust-the-gospels-04-01",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Church leaders chose the Gospels they liked",
+          "body": "The picture of bishops sorting through dozens of Gospels and voting for four is a popular one. The evidence points to something slower and less dramatic.\n\nNo council chose Matthew, Mark, Luke and John. By the time anyone wrote lists, these four were already being read in churches across the Roman world. The church's later decisions largely recognised what congregations had been using for generations."
+        },
+        {
+          "type": "history",
+          "title": "Read aloud on Sundays",
+          "body": "Around AD 150, Justin Martyr described Christian worship in Rome for a pagan audience. On Sundays, he wrote, the 'memoirs of the apostles' or the writings of the prophets were read aloud, as long as time allowed (*First Apology* 67). Elsewhere he says these memoirs are called Gospels.\n\nAround AD 170 his student Tatian wove the Gospels into one continuous account, the *Diatessaron*, meaning 'through four'. It was built on Matthew, Mark, Luke and John."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-02",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Four Gospels was a late, forced choice",
+          "body": "By about AD 180, Irenaeus, bishop of Lyon in Gaul, could treat the fourfold Gospel as something every faithful church already held. He was arguing against groups who used other gospels or only one of the four.\n\nIrenaeus did not invent the four. He defended them, and his argument assumes his readers knew which books he meant."
+        },
+        {
+          "type": "quote",
+          "text": "It is not possible that the Gospels can be either more or fewer in number than they are. For, since there are four zones of the world in which we live, and four principal winds...",
+          "author": "Irenaeus of Lyon",
+          "work": "Against Heresies",
+          "location": "3.11.8",
+          "year": "c. 180",
+          "body": "His comparison with the four winds sounds strange to modern ears. What matters is what it assumes: four Gospels, already fixed."
+        },
+        {
+          "type": "context",
+          "title": "A link to the apostles",
+          "body": "Irenaeus grew up in Asia Minor and says that as a young man he heard Polycarp, bishop of Smyrna, speak of his conversations with John and others who had seen the Lord.\n\nThat is not proof of everything Irenaeus believed, but it places him only a couple of links away from the first generation, writing within roughly 150 years of Jesus' death."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-03",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "What about the 'lost' gospels?",
+          "body": "Thomas, Peter, Judas, Mary: weren't these suppressed because they told a different story?\n\nThey are not lost. You can read them in translation today. Most are known only from fragments or later copies, and most scholars date them later than the four. Many are collections of sayings or secret teachings rather than accounts of Jesus' life, death and resurrection in a real time and place."
+        },
+        {
+          "type": "history",
+          "title": "The Gospel of Thomas",
+          "body": "A complete Coptic copy was found at Nag Hammadi in Egypt in 1945, and Greek fragments had earlier turned up at Oxyrhynchus. It contains 114 sayings with almost no narrative: no crucifixion, no resurrection appearances.\n\nMost scholars date it to the 2nd century; some argue that parts preserve early, independent sayings. It is a serious text worth studying, which is exactly why scholars study it openly."
+        },
+        {
+          "type": "history",
+          "title": "The Gospel of Judas",
+          "body": "Irenaeus mentioned a Gospel of Judas around AD 180, so it existed in some form by then. The surviving copy, in Coptic, is generally dated to the 3rd or 4th century and was published in 2006.\n\nIt presents Judas as the one disciple who truly understands Jesus, within a Gnostic view that treats the physical world as the work of lesser powers. It tells us about 2nd-century debates, not about Jesus' own lifetime."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-04",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "History is written by the winners",
+          "body": "There is truth in this. Early Christianity was more varied than tidy accounts suggest, and the books that kept being copied were the ones the majority church valued.\n\nBut the four were valued for checkable reasons: they were the earliest, they were connected with apostles and their companions, they were read widely rather than in one region, and they matched the teaching the churches had received from the start."
+        },
+        {
+          "type": "history",
+          "title": "Serapion and the Gospel of Peter",
+          "body": "Around AD 200, Serapion, bishop of Antioch, heard that a church in his region was reading a Gospel of Peter. At first he allowed it without reading it. When he did read it, he found teaching he judged foreign to the apostles and withdrew his permission.\n\nEusebius preserves the story (*Church History* 6.12). It shows the process at work: not a decree from above, but testing a book against what was already known."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-05",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Didn't the Council of Nicaea choose the Bible?",
+          "body": "This claim is widely repeated, especially since popular novels made it famous, but it has no basis in the evidence.\n\nThe Council of Nicaea met in AD 325, called by the emperor Constantine. Its main business was the teaching of Arius and whether the Son is truly God. It also addressed the date of Easter and matters of church order. No surviving record shows it discussing which books belong in the Bible."
+        },
+        {
+          "type": "history",
+          "title": "How the list actually took shape",
+          "body": "Some New Testament books were debated for a long time, such as Hebrews, James, 2 Peter and Revelation. The four Gospels were not among them; Eusebius, writing in the early 4th century, lists them among the books universally acknowledged.\n\nThe earliest list matching our 27 books exactly is in a letter of Athanasius of Alexandria from AD 367. Regional councils in North Africa in the 390s later affirmed a similar list."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What did the Council of Nicaea (AD 325) mainly decide?",
+          "options": [
+            "Which Gospels belong in the Bible",
+            "Whether the Son is truly God, against the teaching of Arius",
+            "That the Gospel of Thomas should be destroyed",
+            "The order of the books of the New Testament"
+          ],
+          "answer": 1,
+          "explain": "Nicaea addressed Arius, the date of Easter and church order. The four Gospels were already received long before, as Irenaeus shows around AD 180."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-04-07",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Have you ever been told a confident story about how the Bible was put together? Where did you hear it, and how would you go about checking it?"
+        }
+      ]
+    }
+  ]
+}
