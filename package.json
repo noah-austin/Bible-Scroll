@@ -1,0 +1,1 @@
+{"type":"module","name":"bible-scroll","private":true,"scripts":{"build":"node scripts/build.mjs","start":"npx --yes serve public -l ${PORT:-3000}"}}

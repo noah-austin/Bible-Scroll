@@ -1,0 +1,128 @@
+{
+  "title": "Has the text been changed?",
+  "cards": [
+    {
+      "id": "can-we-trust-the-gospels-03-01",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "We only have copies of copies of copies",
+          "body": "True. No original manuscript of any Gospel survives, and every copy before the printing press was made by hand, with all the slips that involves.\n\nBut the same is true of every ancient book: Plato, Caesar and Tacitus all reach us as copies of copies. The useful question is not whether we have originals, but how many copies we have, how early they are, and how much they agree."
+        },
+        {
+          "type": "context",
+          "title": "How many copies?",
+          "body": "We have more than 5,000 Greek manuscripts of all or part of the New Testament. Most of them are medieval, and many are fragments.\n\nAlongside them are thousands of early translations into Latin, Syriac, Coptic and other languages, and a great many quotations in early Christian writers. Together they give scholars an unusually large body of evidence to compare."
+        },
+        {
+          "type": "history",
+          "title": "The earliest witnesses",
+          "body": "The oldest Gospel fragment usually cited is a scrap of John 18 known as P52, often dated to the 2nd century, though some scholars argue it may be somewhat later.\n\nSubstantial papyri of Luke and John, known as P66 and P75, are usually dated around AD 200 or the early 3rd century. The earliest complete or near-complete Bibles, Codex Sinaiticus and Codex Vaticanus, were copied in the 4th century."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-02",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "More copies doesn't mean more accurate copies",
+          "body": "Correct. A thousand copies of a corrupted text are still corrupted. Numbers alone prove nothing.\n\nWhat numbers allow is comparison. Copyists in different places made different mistakes. When manuscripts from Egypt, Asia Minor and the West agree, and a stray reading appears in only one line of copies, it becomes possible to see where a change entered and what stood there before."
+        },
+        {
+          "type": "context",
+          "title": "Compared with other ancient books",
+          "body": "The first six books of Tacitus' *Annals*, a key source for Roman history, survive in a single medieval manuscript. Many classical works are known from a handful of copies made long after their authors died.\n\nThe Gospels are in a far stronger position. The honest limit is that our earliest copies still come a century or more after the originals, and for that first stretch we have to reason rather than look."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-03",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "There are more variants than words in the Bible",
+          "body": "This is accurate. Estimates of the differences among New Testament manuscripts run into the hundreds of thousands, while the Greek New Testament has roughly 138,000 words.\n\nBut the count is high because there are so many manuscripts, and each difference is counted every time it appears. A spelling change found in 1,000 manuscripts can count as 1,000 variants. The more copies we have, the higher the number climbs."
+        },
+        {
+          "type": "context",
+          "title": "What kinds of variants?",
+          "body": "The great majority are spelling differences, slips of the eye, or changes in word order, which in Greek often makes no difference to the meaning. A smaller number affect meaning, and of those only some have a real claim to be original.\n\nEven Bart Ehrman, one of the best-known critical scholars, has acknowledged that most variants are insignificant, though he draws more skeptical conclusions from the rest than many of his colleagues do."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-04",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Your own Bible brackets the end of Mark",
+          "body": "Open many modern Bibles at Mark 16 and you will find verses 9 to 20 in brackets, with a note that some of the oldest manuscripts lack them. Doesn't that prove the text was tampered with?\n\nIt proves that something was added, and that scholars found it and say so in print. That is textual criticism working in the open, not a cover-up."
+        },
+        {
+          "type": "context",
+          "title": "The long ending of Mark",
+          "body": "Verses 9 to 20 are missing from Codex Sinaiticus and Codex Vaticanus, the two oldest complete manuscripts of Mark, and some manuscripts have a different, shorter ending. Most scholars conclude the long ending was added later.\n\nWhether Mark meant to stop at verse 8 or his original ending was lost is still debated. The added verses largely echo appearances told elsewhere, and no central Christian teaching rests on them alone.",
+          "refs": ["Mark 16:8"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-05",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "The woman caught in adultery was added too?",
+          "body": "Most scholars think so. The story is absent from the earliest Greek manuscripts of John, including P66, P75, Sinaiticus and Vaticanus. In later manuscripts it turns up in different places, including elsewhere in John and after Luke 21:38, which is the mark of a passage looking for a home.\n\nYour Bible likely brackets it for that reason, as the NASB does."
+        },
+        {
+          "type": "context",
+          "title": "Not original, but not necessarily invented",
+          "body": "Many scholars think the story may preserve an early tradition about Jesus that circulated on its own before scribes placed it in the Gospels. Others are more cautious. It is consistent with how Jesus treats sinners and accusers elsewhere.\n\nWhat matters for trust is that we can tell it is a later addition to John. The evidence that reveals the addition is the same evidence that shows the rest of the text was stable.",
+          "refs": ["John 7:53-8:11"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-06",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "If two passages were added, why not others?",
+          "body": "Because these two were not discovered by guessing. They were found by comparing manuscripts, and the same comparison is applied to every verse. Additions of this size leave traces: some witnesses have them, early ones lack them, and they wander.\n\nWhere a reading is uncertain, most modern Bibles say so in a footnote. Readers can see the uncertain places for themselves."
+        },
+        {
+          "type": "context",
+          "title": "What textual criticism can and can't show",
+          "body": "Where we can test the text over time, it proves remarkably stable. P75, copied around AD 200, agrees closely with Codex Vaticanus, copied over a century later.\n\nTextual criticism cannot show us the first copies directly, and a few readings remain genuinely uncertain. What it does show is that the text we read today is, with rare and openly marked exceptions, the text the early church was reading."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-07",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why is the number of manuscript variants so large?",
+          "options": [
+            "Scribes regularly rewrote the Gospels' main teachings",
+            "Each difference is counted in every manuscript where it appears, and there are thousands of manuscripts",
+            "The originals were deliberately destroyed",
+            "Every translation counts as a new variant"
+          ],
+          "answer": 1,
+          "explain": "Most variants are spelling, word order or copying slips, and the total climbs because there are so many manuscripts to compare."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-03-08",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Does it unsettle you or reassure you that Bibles openly mark passages scholars doubt? What do you think honesty about small uncertainties says about trusting the rest?"
+        }
+      ]
+    }
+  ]
+}

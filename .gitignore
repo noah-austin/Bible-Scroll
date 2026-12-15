@@ -1,0 +1,4 @@
+node_modules/
+# Full translation text stays out of the public repo; only quoted verses are committed (data/verses.json)
+data/nasb.full.json
+.DS_Store

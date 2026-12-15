@@ -1,0 +1,143 @@
+{
+  "title": "What kind of books are these?",
+  "cards": [
+    {
+      "id": "can-we-trust-the-gospels-01-01",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Aren't the Gospels just pious stories, not history?",
+          "body": "A fair first question: before asking whether a book is accurate, ask what kind of book it is. A parable, a novel and a biography make different promises.\n\nThe Gospels are not written like myths set in a timeless 'once upon a time'. They name rulers, towns, high priests and governors, and they tell the life, teaching and death of one man. Most scholars today place them in a recognisable ancient genre: the biography."
+        },
+        {
+          "type": "history",
+          "title": "The Gospels as ancient biography",
+          "body": "In 1992 Richard Burridge published *What Are the Gospels?*, comparing them with Greek and Roman 'lives' (*bioi*) such as those by Plutarch and Suetonius. He found the same features: a narrow focus on one person, selected episodes rather than a full timeline, and a great deal of space given to the subject's death.\n\nHis conclusion that the Gospels belong to this family is now widely accepted, though scholars still debate how closely they fit it."
+        },
+        {
+          "type": "context",
+          "title": "What an ancient life promised",
+          "body": "Ancient biographers aimed to show who a person truly was through what they said and did. They were expected to work from real events and sources, but they also selected, condensed, grouped similar material together and reported speeches in their own words.\n\nThat matters later. Judging the Gospels by the standards of a modern court transcript would be like faulting a portrait for not being a photograph."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-02",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Luke was a believer writing for believers",
+          "body": "So why trust him? It is true that Luke is not neutral. He wrote so that a reader called Theophilus would be sure of what he had been taught.\n\nBut Luke also tells us how he worked, which most ancient writers did not bother to do. His opening sentence is short enough to read in full, and it is worth reading slowly."
+        },
+        {
+          "type": "passage",
+          "ref": "Luke 1:1-4",
+          "title": "Luke explains his method"
+        },
+        {
+          "type": "context",
+          "title": "What Luke claims, and what he doesn't",
+          "body": "This preface reads like the openings of Greek historical works: earlier accounts exist, the author has investigated, and he writes in order so the reader can know the truth.\n\nNotice what Luke does not claim. He was not an eyewitness himself. He says the eyewitnesses handed the material down, that others had already written, and that he checked it. A preface is a promise, not proof, but it tells us what kind of book he meant to write."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-03",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Anyone can claim to be an eyewitness",
+          "body": "Quite true. A claim to eyewitness testimony does not prove itself, and the skeptic is right to ask for more than the claim.\n\nStill, it matters what the writers were claiming. The Gospels and the early letters do not present themselves as inspired fiction or private visions. They repeatedly appeal to people who saw and heard Jesus, and they treat that testimony as the foundation of everything else."
+        },
+        {
+          "type": "thread",
+          "title": "The early church's appeal to witnesses",
+          "body": "John's Gospel insists that its testimony comes from someone who saw. The first letter of John stresses what was seen, heard and touched. When the apostles replaced Judas, the requirement was to have been with Jesus from John's baptism onward, so as to be a witness of the resurrection.\n\nThe early church understood itself as a community built on testimony, not on speculation.",
+          "refs": ["John 19:35", "John 21:24", "1 John 1:1-3", "Acts 1:21-22"]
+        },
+        {
+          "type": "context",
+          "title": "Names that no one needed to mention",
+          "body": "Mark says the man forced to carry Jesus' cross was Simon of Cyrene, 'the father of Alexander and Rufus'. The sons play no part in the story. Why name them?\n\nA common suggestion is that Mark's first readers knew them, so they could be asked. Scholars such as Richard Bauckham argue that named minor figures often work this way. It cannot be proved case by case, but it fits a story told among people who knew the witnesses.",
+          "refs": ["Mark 15:21"]
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-04",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "The Gospels are anonymous. Names came later.",
+          "body": "Partly right. None of the four Gospels names its author in the text, and the titles 'according to Matthew' and so on were attached by the church.\n\nBut the titles appear early and are remarkably uniform. By the late 2nd century they are firmly attested, and we know of no rival names attached to these books. And two of them are credited to Mark and Luke, who were not apostles: odd choices if the church simply wanted impressive names."
+        },
+        {
+          "type": "quote",
+          "text": "Mark, having become the interpreter of Peter, wrote down accurately, though not indeed in order, whatsoever he remembered of the things said or done by Christ.",
+          "author": "Papias of Hierapolis, reporting what 'the elder' told him",
+          "work": "Quoted in Eusebius, Church History",
+          "location": "3.39.15",
+          "year": "early 2nd century",
+          "body": "Papias was a bishop in Asia Minor. His books are lost, but the church historian Eusebius preserved this passage in the early 4th century."
+        },
+        {
+          "type": "context",
+          "title": "Where scholars divide",
+          "body": "Tradition holds that Matthew and John were apostles, Mark was Peter's companion and Luke travelled with Paul. Many critical scholars doubt that the apostles Matthew and John wrote the Gospels named for them, while others defend the traditional authors.\n\nThe case for reliability does not stand or fall here. Even a Gospel by an unnamed author can be tested by its date, its sources and how well it fits what we know of its world."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-05",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "They had an agenda, so they can't be objective",
+          "body": "The Gospel writers were not neutral, and they say so. John states plainly that he wrote so that readers would believe.\n\nBut no ancient historian was neutral either. Tacitus wrote with open contempt for several emperors; Josephus wrote partly to defend his people. Historians do not throw out every committed source. They ask whether the writer was in a position to know, whether he was careful, and whether his account can be checked against others.",
+          "refs": ["John 20:30-31"]
+        },
+        {
+          "type": "context",
+          "title": "Conviction is not the same as invention",
+          "body": "Some of the most important testimony we have comes from people who cared deeply about what happened, such as survivors writing about atrocities they lived through. Passion does not make a witness reliable, but it does not make one false.\n\nThe real question is not 'Did they believe?' but 'Did their belief lead them to make things up?' The parts that follow look at the evidence on that question."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-06",
+      "slides": [
+        {
+          "type": "objection",
+          "title": "Arranging and paraphrasing is making things up",
+          "body": "If the Gospels move episodes around and report Jesus' words differently, isn't that a kind of fiction?\n\nOnly by modern standards of verbatim quotation, which ancient writers did not share. Papias said Mark wrote accurately but 'not indeed in order'. Selecting, grouping and summarising were the normal tools of an honest ancient biographer, and readers at the time expected them."
+        },
+        {
+          "type": "context",
+          "title": "Same voice, different words",
+          "body": "Jesus probably taught mostly in Aramaic, yet the Gospels are written in Greek, so almost every saying we have is already a translation. Different wording across the Gospels is what we should expect.\n\nThe fair test is whether the substance is preserved: the same kind of teacher, the same striking images, the same claims. On that test the four portraits agree far more than they differ."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-07",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Which ancient genre do most scholars now think the Gospels most resemble?",
+          "options": ["Myth", "Greco-Roman biography", "Historical novel", "Law code"],
+          "answer": 1,
+          "explain": "Like the 'lives' of Plutarch and Suetonius, the Gospels focus on one person, select their episodes and give a great deal of space to his death."
+        }
+      ]
+    },
+    {
+      "id": "can-we-trust-the-gospels-01-08",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "When you first read the Gospels, what did you assume they were: legend, history, sermon, or something else? Where did that assumption come from, and would you be willing to test it?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "title": "Mark 1 · The beginning",
+  "cards": [
+    {
+      "id": "mark-01-01",
+      "slides": [
+        {
+          "type": "context",
+          "title": "Meet the Gospel of Mark",
+          "body": "Mark is the shortest of the four Gospels, and many scholars think it was the first to be written, probably in the 60s AD.\n\nAn early church leader named Papias, quoted by the historian Eusebius, said that Mark had been Peter's interpreter and wrote down what Peter remembered of Jesus. Tradition identifies him with the John Mark of Acts.",
+          "refs": ["Acts 12:12", "1 Peter 5:13"]
+        },
+        {
+          "type": "context",
+          "title": "Written for outsiders",
+          "body": "Mark seems to have had non-Jewish readers in mind. He stops to explain Jewish washing customs and translates Aramaic words for his audience.\n\nAncient tradition links the Gospel with Rome, where believers faced hostility in the 60s; some scholars propose other places, such as Syria. Either way, Mark writes for people who needed to know exactly who Jesus is and what following him costs.",
+          "refs": ["Mark 7:3-4", "Mark 5:41"]
+        },
+        {
+          "type": "word",
+          "title": "The word that sets the pace",
+          "term": "euthys",
+          "lang": "Greek",
+          "gloss": "immediately, at once, straightaway",
+          "body": "Mark uses this little adverb around forty times, more than the rest of the New Testament combined. In chapter 1 alone the NASB says “immediately” ten times.\n\nThe effect is breathless: scene follows scene with little pause. Then, from chapter 11, Mark slows right down and spends six chapters on a single week in Jerusalem. The pace tells you where the story is heading."
+        }
+      ]
+    },
+    {
+      "id": "mark-01-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:1-8", "title": "The beginning of the good news" },
+        {
+          "type": "word",
+          "title": "Gospel was a public word",
+          "term": "euangelion",
+          "lang": "Greek",
+          "gloss": "good news, a joyful announcement",
+          "body": "Before it was a church word, *euangelion* meant news worth celebrating: a victory, a new ruler. An inscription from Priene (9 BC) calls the birthday of Emperor Augustus the beginning of good news for the world.\n\nIsaiah had used the same idea for God's coming to rescue his people. Mark's first line claims that the real good news begins with Jesus.",
+          "refs": ["Isaiah 40:9", "Isaiah 52:7"]
+        },
+        {
+          "type": "thread",
+          "title": "Three prophets in one quotation",
+          "body": "Mark credits the quotation to Isaiah, but it blends three passages. “I send my messenger ahead of you” echoes God's promise to Israel in the exodus and Malachi's messenger who clears the way for the Lord. The voice in the wilderness is Isaiah 40, the promise that exile would end.\n\nNaming the senior prophet for a combined quotation was a normal practice of the time.",
+          "refs": ["Exodus 23:20", "Malachi 3:1", "Isaiah 40:3"]
+        },
+        {
+          "type": "person",
+          "title": "John, dressed like Elijah",
+          "body": "John's camel-hair clothing and leather belt are not just desert practicality. They match the description of the prophet Elijah, who was remembered as a hairy man with a leather belt.\n\nMalachi closed the prophets with a promise that Elijah would come before the day of the Lord. Later in Mark, Jesus says plainly that Elijah has indeed come, pointing to John.",
+          "refs": ["2 Kings 1:8", "Malachi 4:5", "Mark 9:11-13"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:9-13", "title": "Baptism and testing" },
+        {
+          "type": "thread",
+          "title": "Two scriptures in one sentence",
+          "body": "The voice from heaven echoes two Old Testament passages. “You are My Son” recalls Psalm 2, where God speaks to his anointed king. “In You I am well-pleased” recalls Isaiah 42, where God delights in his chosen Servant and puts his Spirit upon him.\n\nKing and suffering Servant: Mark's whole Gospel holds those two pictures together.",
+          "refs": ["Psalms 2:7", "Isaiah 42:1"]
+        },
+        {
+          "type": "word",
+          "title": "Heaven torn open",
+          "term": "schizō",
+          "lang": "Greek",
+          "gloss": "to tear, split, rip apart",
+          "body": "Where Matthew and Luke say the heavens were opened, Mark uses a stronger verb: they were being torn.\n\nMark uses this verb only once more, at the cross, when the temple veil is torn in two from top to bottom. Straight after that, a Roman centurion calls Jesus the Son of God. The Gospel is framed by two tearings and two declarations of sonship.",
+          "refs": ["Mark 15:38-39"]
+        },
+        {
+          "type": "context",
+          "title": "Forty days with the wild beasts",
+          "body": "Forty is a loaded number. Israel was tested in the wilderness for forty years; Moses and Elijah each spent forty days in God's presence.\n\nOnly Mark mentions the wild beasts. Readers take them in different ways: as a sign of danger and isolation, or as a hint of creation at peace with its rightful king, as in Isaiah's vision. Mark doesn't say which.",
+          "refs": ["Deuteronomy 8:2", "Exodus 34:28", "1 Kings 19:8", "Isaiah 11:6-9"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-04",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:14-15", "title": "The time is fulfilled" },
+        {
+          "type": "context",
+          "title": "John in custody",
+          "body": "Mark mentions John's arrest in passing and tells the full story only in chapter 6: Herod Antipas, ruler of Galilee, imprisoned John for condemning his marriage to his brother's wife.\n\nThe Jewish historian Josephus also records that Herod had John executed, at the fortress of Machaerus east of the Dead Sea. Jesus begins preaching just as the forerunner's voice is silenced.",
+          "refs": ["Mark 6:17-18"]
+        },
+        {
+          "type": "word",
+          "title": "Kingdom means reign",
+          "term": "basileia",
+          "lang": "Greek",
+          "gloss": "kingdom; royal rule, reign",
+          "body": "When Jesus announces the *basileia* of God, he is not mainly describing a territory on a map. The word points to God's active rule, his reign breaking in to put things right.\n\nThis is the theme of Jesus's preaching in the first three Gospels. Everything that follows in Mark, from healings to parables, shows what it looks like when God's reign arrives."
+        }
+      ]
+    },
+    {
+      "id": "mark-01-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:16-20", "title": "Fishers of people" },
+        {
+          "type": "context",
+          "title": "A lake and its trade",
+          "body": "The Sea of Galilee is a freshwater lake about 13 miles long and 8 wide, and fishing was a major industry around its shores.\n\nZebedee had hired servants, so James and John left a working family business, not idle lives. Students in that world usually sought out a teacher to follow. Here the teacher does the choosing, with a two-word command."
+        },
+        {
+          "type": "person",
+          "title": "James and John, sons of Zebedee",
+          "body": "These brothers, with Peter, become Jesus's inner circle, present at moments the others miss, such as the raising of Jairus's daughter and the Transfiguration.\n\nTheir story does not end well by worldly standards. James was the first of the Twelve to be killed for his faith, executed by Herod Agrippa I in Jerusalem around AD 44.",
+          "refs": ["Mark 5:37", "Mark 9:2", "Acts 12:1-2"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-06",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:21-28", "title": "Authority in the synagogue" },
+        {
+          "type": "context",
+          "title": "Capernaum's synagogue",
+          "body": "Capernaum, a fishing town on the lake's north shore, became Jesus's base in Galilee. A synagogue was a local gathering for prayer and the reading of Scripture, and visiting teachers could be invited to speak.\n\nVisitors today see the ruins of a white limestone synagogue from about the 4th or 5th century. Many archaeologists think it stands on the foundations of the one Jesus knew.",
+          "refs": ["Luke 4:16-17", "Acts 13:15"]
+        },
+        {
+          "type": "word",
+          "title": "Teaching with authority",
+          "term": "exousia",
+          "lang": "Greek",
+          "gloss": "authority, right, power to act",
+          "body": "The scribes were experts in the Law, and their teaching typically leaned on the interpretations of earlier teachers. Jesus speaks on his own authority.\n\nMark joins the word to a deed. The crowd sees an unclean spirit obey him and connects the two: a new teaching with authority. In chapter 2 the same word returns, when Jesus claims authority to forgive sins."
+        },
+        {
+          "type": "context",
+          "title": "The demons know",
+          "body": "Notice who recognises Jesus first in Mark. The crowds are amazed but puzzled; the disciples will struggle for chapters. The unclean spirit names him at once: the Holy One of God.\n\nJesus silences it. Mark's question is not only whether people know the right title, but whether they will trust and follow the one who bears it.",
+          "refs": ["Mark 1:34", "Mark 3:11-12"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:29-34", "title": "At Simon's house" },
+        {
+          "type": "context",
+          "title": "Why they waited for sunset",
+          "body": "The Jewish day ran from sunset to sunset, so the Sabbath ended when the sun went down. Carrying loads on the Sabbath was regarded as work.\n\nThat explains the timing. The town waited until the Sabbath was over, then carried their sick to the door. Mark's double note, evening and sunset, makes the scene easy to picture.",
+          "refs": ["Jeremiah 17:21"]
+        },
+        {
+          "type": "word",
+          "title": "She served them",
+          "term": "diakoneō",
+          "lang": "Greek",
+          "gloss": "to serve, wait on, minister to",
+          "body": "This is the verb used of the angels “ministering” to Jesus in the wilderness. Later Jesus uses it of himself: the Son of Man came not to be served but to serve.\n\nSimon's mother-in-law, raised up by Jesus, is the first person in Mark to do what Jesus came to do. The word is ordinary, but Mark makes it the shape of discipleship.",
+          "refs": ["Mark 1:13", "Mark 10:45"]
+        },
+        {
+          "type": "context",
+          "title": "Peter had a wife",
+          "body": "A mother-in-law means Peter was married. Paul mentions years later that Cephas, Peter's Aramaic name, travelled with a believing wife.\n\nIn Capernaum, excavators found a house that early Christians venerated, later covered by an octagonal 5th-century church. Many identify it with Peter's house, though that cannot be proven.",
+          "refs": ["1 Corinthians 9:5"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-08",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why did the people of Capernaum wait until after sunset to bring their sick to Jesus?",
+          "options": [
+            "Jesus only healed in the evening",
+            "The Sabbath ended at sunset, and carrying loads counted as work",
+            "The heat of the day made travel impossible",
+            "The synagogue service lasted all day"
+          ],
+          "answer": 1,
+          "explain": "The Jewish day began at sunset. Once the Sabbath was over, people were free to carry the sick and possessed to Simon's door."
+        }
+      ]
+    },
+    {
+      "id": "mark-01-09",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:35-39", "title": "Prayer before dawn" },
+        {
+          "type": "context",
+          "title": "Three prayers in the dark",
+          "body": "Mark shows Jesus praying alone three times, and each time it is night: here before dawn, after feeding the five thousand, and in Gethsemane.\n\nEach comes at a moment of pressure, when the crowds want him or the cross looms. Here, success is the temptation. Everyone is looking for him, yet he leaves for the next towns, because preaching is what he came for.",
+          "refs": ["Mark 6:46-47", "Mark 14:32-36"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-10",
+      "slides": [
+        { "type": "passage", "ref": "Mark 1:40-45", "title": "A leper made clean" },
+        {
+          "type": "context",
+          "title": "Living outside the camp",
+          "body": "Biblical “leprosy” covered a range of skin diseases, not only what we now call leprosy. The Law required the sufferer to tear his clothes, cry “Unclean!” and live apart.\n\nTouching such a person normally made you unclean too. Jesus touches him anyway, and the contagion runs the other way. Then he sends him to the priest, as the Law prescribed, to be restored publicly.",
+          "refs": ["Leviticus 13:45-46", "Leviticus 14:1-4"]
+        },
+        {
+          "type": "context",
+          "title": "Why keep it quiet?",
+          "body": "Jesus often tells people not to spread news of what he has done. Scholars call this the “messianic secret.” Reasons suggested include avoiding a reputation as a mere wonder-worker and avoiding hopes of a political liberator.\n\nNote the irony here. The man disobeys, and now he can enter towns while Jesus must stay in unpopulated areas. They have swapped places.",
+          "refs": ["Mark 8:29-31"]
+        }
+      ]
+    },
+    {
+      "id": "mark-01-11",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why was Jesus touching the leper so striking?",
+          "options": [
+            "Touching someone unclean normally made a person unclean too",
+            "Jesus had never healed anyone before",
+            "Only priests were allowed to touch the sick",
+            "The man had asked Jesus not to touch him"
+          ],
+          "answer": 0,
+          "explain": "Under the Law, uncleanness spread by contact. Instead of becoming unclean, Jesus makes the man clean."
+        }
+      ]
+    },
+    {
+      "id": "mark-01-12",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Before the crowds found him, Jesus was alone in the dark, praying. Where in your day is there room for that kind of quiet? What would you bring to God there?"
+        }
+      ]
+    }
+  ]
+}
