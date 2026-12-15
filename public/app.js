@@ -35,7 +35,7 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const rich = (s) => esc(s).split(/\n\s*\n/).map((p) => `<p>${p.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>')}</p>`).join('');
 // NASB notation: {supplied words} -> italics, * (historical present marker) dropped.
 // Runs of capitals (Old Testament quotations, "LORD") are set in small caps, as in print editions.
-const verseText = (t) => esc(t.replace(/`/g, '‘').replace(/(\S)'/g, '$1’')).replace(/\{([^}]*)\}/g, '<i>$1</i>').replace(/\*(?=\w)/g, '')
+const verseText = (t) => esc(t.replace(/`/g, "'")).replace(/\{([^}]*)\}/g, '<i>$1</i>').replace(/\*(?=\w)/g, '')
   .replace(/\b([A-Z])([A-Z]+(?:[\s,;:'’-]+[A-Z]+)*)\b/g, '$1<span class="sc">$2</span>');
 function scriptureHtml(verses) {
   const words = verses.reduce((n, v) => n + v.t.split(/\s+/).length, 0);
