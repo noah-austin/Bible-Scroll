@@ -1,0 +1,144 @@
+{
+  "title": "Forgiveness, resurrection, life everlasting",
+  "cards": [
+    {
+      "id": "apostles-creed-07-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The forgiveness of sins",
+          "body": "God forgives sin freely through Christ. He does not pretend sin is harmless; he deals with it at the cross, cancelling the debt that stood against us. Forgiveness is not earned and not partial. It sits in the creed's third section, among the gifts God gives through the Spirit in the church.",
+          "refs": ["Ephesians 1:7", "Colossians 2:13-14", "1 John 1:9", "Acts 2:38"]
+        },
+        {
+          "type": "thread",
+          "title": "Remembered no more",
+          "body": "The psalmist says God removes our transgressions as far as the east is from the west. Micah pictures him casting sins into the depths of the sea. Jeremiah promises a new covenant in which God will remember sin no more, and Hebrews says that covenant has come in Christ.",
+          "refs": ["Psalms 103:10-12", "Micah 7:18-19", "Jeremiah 31:31-34", "Hebrews 10:15-18"]
+        },
+        {
+          "type": "word",
+          "title": "Forgiveness as release",
+          "term": "aphesis",
+          "lang": "Greek",
+          "gloss": "release; forgiveness",
+          "body": "The common New Testament word for forgiveness, *aphesis*, also means release. In Nazareth Jesus reads Isaiah's words about release to the captives and setting the oppressed free; both phrases use this word. Forgiveness in the New Testament is not only a cleared record but a kind of liberation.",
+          "refs": ["Luke 4:18", "Ephesians 1:7"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The resurrection of the body",
+          "body": "Christians do not hope merely for souls escaping to heaven. They hope that at Christ's return the dead will be raised bodily: the same people, made imperishable, glorious and powerful. Jesus's resurrection is the first fruits of the harvest. As his body was raised and transformed, so theirs will be.",
+          "refs": ["1 Corinthians 15:20-23", "1 Corinthians 15:42-44", "Philippians 3:20-21", "John 5:28-29", "Daniel 12:2"]
+        },
+        {
+          "type": "history",
+          "title": "The resurrection of the flesh",
+          "body": "The old Roman creed did not say *body* but *flesh*: *carnis resurrectionem*, and the Latin creed still does. The bluntness was deliberate. Some teachers held that only the spirit could be saved and matter was worthless. Early writers such as Tertullian, in his work *On the Resurrection of the Flesh*, insisted that God redeems the whole person."
+        },
+        {
+          "type": "objection",
+          "title": "\"What about bodies long decayed or destroyed?\"",
+          "body": "The early church heard this question constantly, and Paul faced it already: how are the dead raised, and with what kind of body? His answer is a seed. What is sown is not the plant that grows, yet the plant truly comes from it. The God who made everything from nothing is not limited by what remains in the ground.",
+          "refs": ["1 Corinthians 15:35-38", "Romans 4:17"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The life everlasting",
+          "body": "Eternal life is more than endless time. Jesus defines it as knowing the only true God and the one he sent. It begins now for those who have the Son, and it is completed in a renewed creation, where God dwells with his people and death is no more.",
+          "refs": ["John 17:3", "1 John 5:11-13", "Revelation 21:1-4"]
+        },
+        {
+          "type": "word",
+          "title": "Life of the age to come",
+          "term": "zōē aiōnios",
+          "lang": "Greek",
+          "gloss": "eternal life",
+          "body": "The adjective *aiōnios* is related to *aiōn*, \"age\". Jewish hope spoke of this age and the age to come, and Jesus uses the same frame: in the age to come, eternal life. The New Testament's surprise is that the life of that coming age has already begun for those joined to Christ.",
+          "refs": ["Mark 10:30", "John 5:24"]
+        },
+        {
+          "type": "thread",
+          "title": "Back to the tree of life",
+          "body": "In Genesis the tree of life stands in the garden, and after the fall the way to it is guarded. In the Bible's last chapter it reappears beside the river of the water of life, its leaves for the healing of the nations, and there is no longer any curse. The story ends where it began, only more so.",
+          "refs": ["Genesis 2:9", "Genesis 3:22-24", "Revelation 22:1-5"]
+        },
+        {
+          "type": "misread",
+          "title": "Not clouds and harps",
+          "body": "The popular picture of eternity is souls floating on clouds. Scripture's final picture is earthier: a new heaven and a new earth, a city, and God dwelling with his people. Between death and resurrection, believers are \"with Christ\", which Paul calls very much better. But that is a waiting room, not the final home.",
+          "refs": ["Philippians 1:23", "2 Corinthians 5:8", "Revelation 21:1-3"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-04",
+      "slides": [
+        {
+          "type": "history",
+          "title": "The creed as a teaching tool",
+          "body": "In the Reformation, catechisms taught the faith by walking through the creed, the Ten Commandments and the Lord's Prayer. Luther's Small Catechism (1529) and the Heidelberg Catechism (1563) both do this, and the Catholic Roman Catechism (1566) covers the same ground. The Heidelberg Catechism gives over thirty questions to the creed, after opening with a question about comfort."
+        },
+        {
+          "type": "quote",
+          "text": "That I, with body and soul, both in life and in death, am not my own, but belong to my faithful Saviour Jesus Christ.",
+          "author": "Heidelberg Catechism",
+          "work": "Heidelberg Catechism",
+          "location": "Question and Answer 1",
+          "year": "1563",
+          "body": "The answer to the catechism's first question: What is your only comfort in life and in death? Note \"body and soul\": the creed's hope is for the whole person."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-05",
+      "slides": [
+        {
+          "type": "word",
+          "title": "Amen",
+          "term": "amen",
+          "lang": "Hebrew",
+          "gloss": "truly; so be it",
+          "body": "The creed ends with *Amen*, a Hebrew word from a root meaning firm or reliable. Israel answered God's word with it, and Jesus startlingly began his own sayings with it: \"Truly I say to you\". Paul says that all God's promises are yes in Christ, and Revelation calls Jesus himself \"The Amen\".",
+          "refs": ["Deuteronomy 27:15", "Matthew 5:18", "2 Corinthians 1:20", "Revelation 3:14"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What did the old Roman creed say where English versions now say \"the resurrection of the body\"?",
+          "options": [
+            "The resurrection of the soul",
+            "The resurrection of the flesh",
+            "The immortality of the spirit",
+            "The return to the garden"
+          ],
+          "answer": 1,
+          "explain": "The Latin reads carnis resurrectionem, the resurrection of the flesh. The blunt wording rejected the idea that only the spirit is saved: Christian hope is for the whole person, body included."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-07-07",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "You have now walked through the whole creed. Say it once more, slowly, from \"I believe\" to \"Amen\". Where does your Amen come most easily today, and where is it still a prayer?"
+        }
+      ]
+    }
+  ]
+}

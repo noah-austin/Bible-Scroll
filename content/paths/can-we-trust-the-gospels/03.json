@@ -12,12 +12,12 @@
         {
           "type": "context",
           "title": "How many copies?",
-          "body": "We have more than 5,000 Greek manuscripts of all or part of the New Testament. Most of them are medieval, and many are fragments.\n\nAlongside them are thousands of early translations into Latin, Syriac, Coptic and other languages, and a great many quotations in early Christian writers. Together they give scholars an unusually large body of evidence to compare."
+          "body": "We have more than 5,000 Greek manuscripts of all or part of the New Testament. Most of them are medieval, and many are fragments.\n\nAlongside them are thousands of manuscripts of early translations into Latin, Syriac, Coptic and other languages, and a great many quotations in early Christian writers. Together they give scholars an unusually large body of evidence to compare."
         },
         {
           "type": "history",
           "title": "The earliest witnesses",
-          "body": "The oldest Gospel fragment usually cited is a scrap of John 18 known as P52, often dated to the 2nd century, though some scholars argue it may be somewhat later.\n\nSubstantial papyri of Luke and John, known as P66 and P75, are usually dated around AD 200 or the early 3rd century, though some scholars argue for later dates. The earliest complete or near-complete Bibles, Codex Sinaiticus and Codex Vaticanus, were copied in the 4th century."
+          "body": "The oldest Gospel fragment usually cited is a scrap of John 18 known as P52, often dated to the 2nd century, though some scholars argue it may be somewhat later.\n\nTwo substantial papyri, P66 (John) and P75 (Luke and John), are usually dated around AD 200 or the early 3rd century, though some scholars argue for later dates. The earliest complete or near-complete Bibles, Codex Sinaiticus and Codex Vaticanus, were copied in the 4th century."
         }
       ]
     },
@@ -32,7 +32,7 @@
         {
           "type": "context",
           "title": "Compared with other ancient books",
-          "body": "The first six books of Tacitus' *Annals*, a key source for Roman history, survive in a single medieval manuscript. Many classical works are known from a handful of copies made long after their authors died.\n\nThe Gospels are in a far stronger position. The honest limit is that our earliest copies still come a century or more after the originals, and for that first stretch we have to reason rather than look."
+          "body": "The first six books of Tacitus' *Annals*, a key source for Roman history, survive in a single medieval manuscript. Many classical works are known from a handful of copies made long after their authors died.\n\nThe Gospels are in a far stronger position. The honest limit is that our earliest substantial copies still come a century or more after the originals, and for that first stretch we have to reason rather than look."
         }
       ]
     },
@@ -41,8 +41,8 @@
       "slides": [
         {
           "type": "objection",
-          "title": "There are more variants than words in the Bible",
-          "body": "This is accurate. Estimates of the differences among New Testament manuscripts run into the hundreds of thousands, while the Greek New Testament has roughly 138,000 words.\n\nBut the count is high because there are so many manuscripts, and each difference is counted every time it appears. A spelling change found in 1,000 manuscripts can count as 1,000 variants. The more copies we have, the higher the number climbs."
+          "title": "There are more variants than words in the New Testament",
+          "body": "This is accurate. Estimates of the differences among New Testament manuscripts run into the hundreds of thousands, while the Greek New Testament has roughly 138,000 words.\n\nBut the count is high because there are so many manuscripts. Every hand-made copy has its own slips, so each one compared adds differences to the tally. A text surviving in a single copy would have no variants at all, and no way of checking it."
         },
         {
           "type": "context",
@@ -89,12 +89,12 @@
         {
           "type": "objection",
           "title": "If two passages were added, why not others?",
-          "body": "Because these two were not discovered by guessing. They were found by comparing manuscripts, and the same comparison is applied to every verse. Additions of this size leave traces: some witnesses have them, early ones lack them, and they wander.\n\nWhere a reading is uncertain, most modern Bibles say so in a footnote. Readers can see the uncertain places for themselves."
+          "body": "Because these two were not discovered by guessing. They were found by comparing manuscripts, and the same comparison is applied to every verse. Additions of this size leave traces: some witnesses have them, early ones lack them, or they wander.\n\nWhere a reading is uncertain, most modern Bibles say so in a footnote. Readers can see the uncertain places for themselves."
         },
         {
           "type": "context",
           "title": "What textual criticism can and can't show",
-          "body": "Where we can test the text over time, it proves remarkably stable. P75, copied around AD 200, agrees closely with Codex Vaticanus, copied over a century later.\n\nTextual criticism cannot show us the first copies directly, and a few readings remain genuinely uncertain. What it does show is that the text we read today is very close to what the earliest surviving copies contain, and that the doubtful places are relatively few and openly marked."
+          "body": "Where we can test the text over time, it proves remarkably stable. P75, usually dated around AD 200, agrees closely with Codex Vaticanus, copied over a century later.\n\nTextual criticism cannot show us the first copies directly, and a few readings remain genuinely uncertain. What it does show is that the text we read today is very close to what the earliest surviving copies contain, and that the doubtful places are relatively few and openly marked."
         }
       ]
     },
@@ -106,7 +106,7 @@
           "question": "Why is the number of manuscript variants so large?",
           "options": [
             "Scribes regularly rewrote the Gospels' main teachings",
-            "Each difference is counted in every manuscript where it appears, and there are thousands of manuscripts",
+            "Thousands of hand-copied manuscripts survive, and each one compared adds its own differences",
             "The originals were deliberately destroyed",
             "Every translation counts as a new variant"
           ],

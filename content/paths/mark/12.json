@@ -1,0 +1,240 @@
+{
+  "title": "Mark 12 · Questions in the temple",
+  "cards": [
+    {
+      "id": "mark-12-01",
+      "slides": [
+        {
+          "type": "context",
+          "title": "Where we are: tested in the temple courts",
+          "body": "Jesus is still in the temple courts, facing the leaders who questioned his authority. Now comes a run of confrontations. He tells a parable aimed at them. Then groups who rarely agreed, Pharisees with Herodians, then Sadducees, then a scribe, each bring a test question.\n\nJesus answers them all, asks a question of his own, warns against showy religion and points to a poor widow."
+        }
+      ]
+    },
+    {
+      "id": "mark-12-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:1-5", "title": "The vineyard" },
+        {
+          "type": "thread",
+          "title": "Isaiah's vineyard",
+          "body": "Jesus opens with words from Isaiah's song of the vineyard: planted, walled, with a wine vat and a tower. Isaiah's hearers knew the vineyard was Israel, tended by God, which yielded only worthless grapes.\n\nJesus shifts the focus. In his story the vineyard is fine; the trouble is the tenants put in charge of it. The leaders listening understood exactly who that meant.",
+          "refs": ["Isaiah 5:1-7", "Mark 12:12"]
+        },
+        {
+          "type": "context",
+          "title": "Tenants and servants",
+          "body": "Absentee landowners leasing estates to tenant farmers were a familiar feature of Jesus' world, with rent paid as a share of the harvest.\n\nThe servants sent one after another recall God's prophets. The Chronicler summed up Israel's history the same way: God sent his messengers again and again, and they were mocked and despised.",
+          "refs": ["2 Chronicles 36:15-16", "Jeremiah 7:25-26"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:6-12", "title": "The beloved son" },
+        {
+          "type": "thread",
+          "title": "One more to send",
+          "body": "The owner's last envoy is his *beloved son*, the very words the voice from heaven spoke over Jesus at his baptism and on the mountain.\n\nIn his own parable, Jesus is not one more prophet in a line of servants. He is the son and heir. He knows the tenants will kill him, and he tells the story to the men who will do it.",
+          "refs": ["Mark 1:11", "Mark 9:7"]
+        },
+        {
+          "type": "thread",
+          "title": "The rejected stone",
+          "body": "Jesus ends with Psalm 118, the same psalm the crowds sang as he entered the city. A stone the builders threw away becomes the cornerstone that holds the building together.\n\nRejection is not the end of the story; God reverses it. The first Christians returned to this verse again and again to explain the crucifixion and resurrection.",
+          "refs": ["Psalms 118:22-23", "Acts 4:10-11", "1 Peter 2:7"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-04",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:13-17", "title": "Caesar's coin" },
+        {
+          "type": "context",
+          "title": "A perfect trap",
+          "body": "Pharisees, who resented Roman rule, and Herodians, supporters of the Herod family's Roman-backed power, made odd allies. The poll-tax was a hated symbol: when Judea came under direct Roman rule in AD 6, a census for taxation sparked a revolt led by Judas the Galilean.\n\nAnswer yes, and Jesus loses the crowd. Answer no, and he can be reported to Rome as a rebel.",
+          "refs": ["Acts 5:37", "Mark 3:6"]
+        },
+        {
+          "type": "word",
+          "title": "Whose image?",
+          "term": "eikōn",
+          "lang": "Greek",
+          "gloss": "image, likeness",
+          "body": "The denarius was most likely one of Tiberius, bearing his head and an inscription calling him son of the divine Augustus. Jesus asks whose *likeness*, *eikōn*, it carries.\n\nThe same word appears in the Greek Old Testament when God makes humankind in his image. Many readers draw the conclusion Jesus leaves unspoken: give the coin to the one whose image it bears, and give yourself to God.",
+          "refs": ["Genesis 1:26-27"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:18-23", "title": "Seven brothers" },
+        {
+          "type": "person",
+          "title": "The Sadducees",
+          "body": "The Sadducees were a party linked with the priestly aristocracy that ran the temple. Unlike the Pharisees, they denied the resurrection, and they gave special weight to the five books of Moses.\n\nThis is their only appearance in Mark. With their power tied to the temple, Jesus' recent actions there made them natural opponents.",
+          "refs": ["Acts 23:8"]
+        },
+        {
+          "type": "context",
+          "title": "Levirate marriage",
+          "body": "The Sadducees cite the law of levirate marriage: if a man died childless, his brother was to marry the widow so the dead man's name would continue. The story of Ruth turns on a version of this custom.\n\nThe Sadducees stretch it to absurdity, seven brothers and one wife, to make belief in resurrection look ridiculous.",
+          "refs": ["Deuteronomy 25:5-6", "Ruth 4:5"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-06",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:24-27", "title": "God of the living" },
+        {
+          "type": "thread",
+          "title": "At the burning bush",
+          "body": "Jesus answers from Moses, the Sadducees' own court of appeal. At the bush, God named himself the God of Abraham, Isaac and Jacob, men who had died long before.\n\nGod does not bind himself to the dead and then abandon them. If he is still their God, they live to him. The Sadducees' error, Jesus says, is underestimating both the Scriptures and the power of God.",
+          "refs": ["Exodus 3:6", "Exodus 3:15"]
+        },
+        {
+          "type": "misread",
+          "title": "Do we become angels?",
+          "body": "Jesus does not say people turn into angels. He says that risen people will be *like* angels: in Mark the likeness is that they neither marry nor are given in marriage, and Luke adds that they can no longer die.\n\nResurrection life is not this life simply resumed. Paul makes a similar point: what is raised is the same person, transformed, as a plant differs from its seed.",
+          "refs": ["Luke 20:35-36", "1 Corinthians 15:42-44"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-07",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "How did Jesus answer the Sadducees' question about the seven brothers?",
+          "options": [
+            "He argued from the books of Moses, which they accepted, that God is the God of the living",
+            "He quoted the prophet Daniel on the resurrection",
+            "He refused to answer",
+            "He said marriage continues unchanged after death"
+          ],
+          "answer": 0,
+          "explain": "Jesus met the Sadducees on their own ground, the books of Moses, pointing to God's words at the burning bush. He also corrected their picture: resurrection life is not this life resumed."
+        }
+      ]
+    },
+    {
+      "id": "mark-12-08",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:28-31", "title": "The foremost commandment" },
+        {
+          "type": "word",
+          "title": "Hear, O Israel",
+          "term": "shema",
+          "lang": "Hebrew",
+          "gloss": "hear, listen (often: listen and obey)",
+          "body": "Jesus begins with the *Shema*, named after its first Hebrew word, *hear*. Devout Jews recited it every morning and evening.\n\nIn Hebrew, to hear often means to heed: listening that becomes obedience. Israel's creed is not only that God is one, but that his people respond with everything they are.",
+          "refs": ["Deuteronomy 6:4-9"]
+        },
+        {
+          "type": "thread",
+          "title": "Two loves joined",
+          "body": "Asked for one commandment, Jesus gives two: love for God from Deuteronomy 6 and love for neighbour from Leviticus 19. He ranks them together above every other command; in Matthew he says the whole Law and the Prophets depend on them.\n\nMark's list has four terms, heart, soul, mind and strength, where Deuteronomy's Hebrew has three. The whole person is meant.",
+          "refs": ["Deuteronomy 6:4-5", "Leviticus 19:18", "Matthew 22:40"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-09",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:32-34", "title": "Not far from the kingdom" },
+        {
+          "type": "thread",
+          "title": "Better than sacrifice",
+          "body": "Standing in the courts where sacrifices were offered daily, the scribe says this love is *much more than all burnt offerings and sacrifices*. He echoes the prophets: Samuel told Saul that to obey is better than sacrifice, and Hosea that God delights in loyalty rather than sacrifice.\n\nJesus says he is not far from the kingdom. Close, but not yet in.",
+          "refs": ["1 Samuel 15:22", "Hosea 6:6"]
+        },
+        {
+          "type": "context",
+          "title": "A friendly scribe",
+          "body": "Most scribes in Mark are critics, some sent down from Jerusalem to find fault. This one listens, recognises a good answer and asks a sincere question, and Jesus commends him.\n\nRight after this, Jesus warns against scribes who crave honour. Mark lets both portraits stand side by side: the dividing line does not fall neatly between groups.",
+          "refs": ["Mark 3:22", "Mark 12:38-40"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-10",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:35-37", "title": "David's Lord" },
+        {
+          "type": "context",
+          "title": "Son and Lord",
+          "body": "Jesus is not denying that the Messiah descends from David. Bartimaeus called him Son of David, and Jesus did not refuse the title. His point is that it is too small.\n\nIn the psalm, David, Israel's greatest king, calls the coming one *my Lord*. A mere descendant would not be addressed that way. The Messiah is David's son and David's Lord."
+        },
+        {
+          "type": "thread",
+          "title": "Psalm 110",
+          "body": "Psalm 110 is one of the Old Testament texts most often quoted or echoed in the New Testament. Its picture of one seated at God's right hand became central to how the first Christians spoke of the risen Jesus.\n\nPeter uses it at Pentecost, and Hebrews builds on it. At his trial, Jesus will answer the high priest with the same image.",
+          "refs": ["Psalms 110:1", "Acts 2:34-36", "Hebrews 1:13", "Mark 14:62"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-11",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What point does Jesus make by quoting Psalm 110?",
+          "options": [
+            "The Messiah is greater than a descendant of David: David himself calls him Lord",
+            "The Messiah would not be descended from David",
+            "David himself was the Messiah",
+            "The scribes had misquoted the psalm"
+          ],
+          "answer": 0,
+          "explain": "Jesus does not reject the title Son of David; Bartimaeus used it and Jesus accepted it. He shows it is not big enough: David, speaking in the Holy Spirit, calls the Messiah his Lord."
+        }
+      ]
+    },
+    {
+      "id": "mark-12-12",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:38-40", "title": "Long robes" },
+        {
+          "type": "context",
+          "title": "Devouring widows' houses",
+          "body": "Long robes and the best seats signalled status as teachers of the law. The charge that some scribes *devour widows' houses* is sharper. Exactly how is unclear: suggestions include exploiting their role as legal advisers or trustees of estates, or living off the generosity of devout widows.\n\nEither way, the law repeatedly commanded care for widows, and those who knew it best were breaking it.",
+          "refs": ["Exodus 22:22-24", "Deuteronomy 10:18"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-13",
+      "slides": [
+        { "type": "passage", "ref": "Mark 12:41-44", "title": "Two small coins" },
+        {
+          "type": "word",
+          "title": "The smallest coin",
+          "term": "lepton",
+          "lang": "Greek",
+          "gloss": "small coin; the smallest copper coin in circulation",
+          "body": "The widow's two coins were *lepta*, the smallest coins in use in Judea. Mark explains their value for readers who did not know them: together they make a *quadrans*, a Roman coin worth one sixty-fourth of a denarius, a labourer's daily wage.\n\nExplaining Jewish money in Roman terms is one of the clues that Mark wrote with readers in the Roman world in mind.",
+          "refs": ["Matthew 20:2"]
+        },
+        {
+          "type": "context",
+          "title": "Praise, lament, or both?",
+          "body": "Later Jewish tradition describes trumpet-shaped collection chests in the temple courts. Jesus praises the widow's total gift.\n\nBut Mark places her right after the warning about those who devour widows' houses, and right before Jesus predicts the temple's destruction. Some interpreters hear lament as well as praise: she gave everything to an institution about to fall. Either way, Jesus sees what others overlook.",
+          "refs": ["Mark 12:40", "Mark 13:1-2"]
+        }
+      ]
+    },
+    {
+      "id": "mark-12-14",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "The widow gave all she had to live on. What would it look like for you to love God with all your heart, soul, mind and strength in one concrete choice today?"
+        }
+      ]
+    }
+  ]
+}

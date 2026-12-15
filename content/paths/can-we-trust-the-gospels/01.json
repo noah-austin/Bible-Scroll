@@ -27,7 +27,7 @@
         {
           "type": "objection",
           "title": "Luke was a believer writing for believers",
-          "body": "So why trust him? It is true that Luke is not neutral. He wrote so that a reader called Theophilus would be sure of what he had been taught.\n\nBut Luke also tells us how he worked, which most ancient writers did not bother to do. His opening sentence is short enough to read in full, and it is worth reading slowly."
+          "body": "So why trust him? It is true that Luke is not neutral. He wrote so that a reader called Theophilus would be sure of what he had been taught.\n\nBut Luke also tells us how he worked, as the more careful ancient writers did. His opening sentence is short enough to read in full, and it is worth reading slowly."
         },
         {
           "type": "passage",
@@ -37,7 +37,7 @@
         {
           "type": "context",
           "title": "What Luke claims, and what he doesn't",
-          "body": "This preface reads like the openings of Greek historical works: earlier accounts exist, the author has investigated, and he writes in order so the reader can know the truth.\n\nNotice what Luke does not claim. He was not an eyewitness himself. He says the eyewitnesses handed the material down, that others had already written, and that he checked it. A preface is a promise, not proof, but it tells us what kind of book he meant to write."
+          "body": "This preface resembles the prefaces of Greek historical and technical works: earlier accounts exist, the author has investigated, and he writes in order so the reader can know the truth.\n\nNotice what Luke does not claim. He was not an eyewitness himself. He says the eyewitnesses handed the material down, that others had already written, and that he checked it. A preface is a promise, not proof, but it tells us what kind of book he meant to write."
         }
       ]
     },
@@ -69,16 +69,16 @@
         {
           "type": "objection",
           "title": "The Gospels are anonymous. Names came later.",
-          "body": "Partly right. None of the four Gospels names its author in the text, and the titles 'according to Matthew' and so on were attached by the church.\n\nBut the titles appear early and are remarkably uniform. By the late 2nd century they are firmly attested, and we know of no rival names attached to these books. And two of them are credited to Mark and Luke, who were not apostles: odd choices if the church simply wanted impressive names."
+          "body": "Partly right. None of the four Gospels names its author in the text, and the titles 'according to Matthew' and so on stand outside it. When they were first attached is debated.\n\nBut the titles appear early and are remarkably uniform. By the late 2nd century they are firmly attested, and we know of no rival names attached to these books. And two of them are credited to Mark and Luke, who were not apostles: odd choices if the church simply wanted impressive names."
         },
         {
           "type": "quote",
-          "text": "Mark, having become the interpreter of Peter, wrote down accurately, though not indeed in order, whatsoever he remembered of the things said or done by Christ.",
+          "text": "Mark, having become the interpreter of Peter, wrote down accurately ... whatsoever he remembered of the things said or done by Christ.",
           "author": "Papias of Hierapolis, reporting what 'the elder' told him",
-          "work": "Quoted in Eusebius, Church History",
+          "work": "Quoted in Eusebius, Church History (trans. A. C. McGiffert)",
           "location": "3.39.15",
           "year": "early 2nd century",
-          "body": "Papias was a bishop in Asia Minor. His books are lost, but the church historian Eusebius preserved this passage in the early 4th century."
+          "body": "Papias was a bishop in Asia Minor. His books are lost, but Eusebius preserved this passage in the early 4th century. The words omitted here add that Mark did not write in order."
         },
         {
           "type": "context",
@@ -109,12 +109,12 @@
         {
           "type": "objection",
           "title": "Arranging and paraphrasing is making things up",
-          "body": "If the Gospels move episodes around and report Jesus' words differently, isn't that a kind of fiction?\n\nOnly by modern standards of verbatim quotation, which ancient writers did not share. Papias said Mark wrote accurately but 'not indeed in order'. Selecting, grouping and summarising were the normal tools of an honest ancient biographer, and readers at the time expected them."
+          "body": "If the Gospels move episodes around and report Jesus' words differently, isn't that a kind of fiction?\n\nOnly by modern standards of verbatim quotation, which ancient writers did not share. Papias said Mark wrote accurately but not in order. Selecting, grouping and summarising were the normal tools of an honest ancient biographer, and readers at the time expected them."
         },
         {
           "type": "context",
           "title": "Same voice, different words",
-          "body": "Jesus probably taught mostly in Aramaic, yet the Gospels are written in Greek, so almost every saying we have is already a translation. Different wording across the Gospels is what we should expect.\n\nThe fair test is whether the substance is preserved: the same kind of teacher, the same striking images, the same claims. On that test the four portraits agree far more than they differ."
+          "body": "Jesus probably taught mostly in Aramaic, yet the Gospels are written in Greek, so almost every saying we have is already a translation. Different wording across the Gospels is what we should expect.\n\nThe fair test is whether the substance is preserved: the same kind of teacher, the same striking images, the same claims. John's Gospel sounds the most different, and scholars weigh that variously. Still, across all four the central figure is recognisably the same."
         }
       ]
     },

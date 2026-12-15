@@ -7,14 +7,14 @@
         {
           "type": "objection",
           "title": "The Gospels can't even agree on the empty tomb",
-          "body": "Mark has a young man at the tomb, Matthew an angel, Luke two men, John two angels. If the writers can't agree on that, why trust the rest?\n\nThe differences are real, and readers should see them. But mentioning one figure does not deny a second, and later in Luke the women's report is called 'a vision of angels'. All four agree on the core: women went early, found the tomb empty and were told Jesus was alive.",
+          "body": "Mark has a young man at the tomb, Matthew an angel, Luke two men, John two angels. If the writers can't agree on that, why trust the rest?\n\nThe differences are real. But mentioning one figure need not deny a second, and later in Luke the women's report is called 'a vision of angels'. All four agree on the core: early on the first day of the week Mary Magdalene, with other women in three accounts, found the tomb open and the body gone.",
           "refs": ["Mark 16:5", "Matthew 28:2", "Luke 24:4", "Luke 24:23", "John 20:12"]
         },
         {
           "type": "context",
-          "title": "What independent witnesses look like",
-          "body": "When several accounts agree word for word on every detail, historians suspect copying or collusion. Accounts that agree on the main events but differ in what they include are typical of independent testimony.\n\nAncient biographers also felt free to abbreviate and compress. In Matthew a synagogue official says his daughter 'has just died'; in Mark, Jairus says she is 'at the point of death', and news of her death arrives later. Matthew tells it in shorter form.",
-          "refs": ["Matthew 9:18", "Mark 5:23"]
+          "title": "Agreement and difference",
+          "body": "The Gospels are not four wholly independent witnesses: most scholars think Matthew and Luke drew on Mark. Yet each has material of its own, and none smoothed away the differences, as colluding writers would.\n\nAncient biographers also felt free to abbreviate. In Matthew an official says his daughter 'has just died'; in Mark, Jairus says she is 'at the point of death', and news of her death arrives later. Matthew appears to compress the story.",
+          "refs": ["Matthew 9:18", "Mark 5:23", "Mark 5:35"]
         },
         {
           "type": "context",
@@ -53,10 +53,10 @@
           "type": "quote",
           "text": "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus.",
           "author": "Tacitus",
-          "work": "Annals",
+          "work": "Annals (trans. Church and Brodribb)",
           "location": "15.44",
           "year": "c. 116",
-          "body": "Tacitus despised Christianity, calling it a 'mischievous superstition' in the same passage, so he had no reason to invent this."
+          "body": "Tacitus despised Christianity, calling it a 'mischievous superstition' in the same passage. He is no friendly witness, though he does not say where his information came from."
         },
         {
           "type": "history",
@@ -78,7 +78,7 @@
           "text": "...he assembled the sanhedrim of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others...",
           "author": "Flavius Josephus",
           "work": "Antiquities of the Jews (trans. William Whiston)",
-          "location": "20.200",
+          "location": "20.9.1 (section 200)",
           "year": "c. 93",
           "body": "This second, passing reference, to the high priest Ananus executing James in AD 62, is accepted as authentic by most scholars."
         }
@@ -90,7 +90,7 @@
         {
           "type": "objection",
           "title": "Of course they made their hero look good",
-          "body": "If the Gospel writers were polishing a legend, they did a strange job. They report that Jesus was baptised by John, which could suggest he needed repentance. They say that in his home town he 'could do no miracle there' except heal a few sick people, that his family thought he had lost his senses, and that on the cross he cried out asking why God had forsaken him.\n\nThese are details a careful inventor would leave out.",
+          "body": "If the Gospel writers were polishing a legend, they did a strange job. They report that Jesus was baptised by John, which could suggest he needed repentance. They say that in his home town he 'could do no miracle there' except heal a few sick people, that his own people said he had lost his senses, and that on the cross he cried out asking why God had forsaken him.\n\nThese are details a careful inventor would leave out.",
           "refs": ["Mark 1:9", "Mark 6:5", "Mark 3:21", "Mark 15:34"]
         },
         {
@@ -130,7 +130,7 @@
             "His list of the twelve apostles"
           ],
           "answer": 1,
-          "explain": "The paragraph in book 18 was expanded by Christian copyists. The note in book 20 about the execution of James in AD 62 is widely accepted as Josephus' own."
+          "explain": "Most scholars think the paragraph in book 18 was expanded by Christian copyists. The note in book 20 about the execution of James in AD 62 is widely accepted as Josephus' own."
         }
       ]
     },

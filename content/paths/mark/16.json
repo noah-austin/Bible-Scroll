@@ -1,0 +1,191 @@
+{
+  "title": "Mark 16 · He is not here",
+  "cards": [
+    {
+      "id": "mark-16-01",
+      "slides": [
+        {
+          "type": "story",
+          "title": "The third day",
+          "body": "Jesus died on Friday afternoon and was buried before sunset. Saturday was the Sabbath, a day of enforced stillness. His followers were scattered, and his body lay in a rock tomb behind a stone.\n\nThree times Jesus had told his disciples plainly that he would be killed and would rise again after three days. Mark's final chapter is short. It begins with grieving women and a heavy stone.",
+          "refs": ["Mark 8:31", "Mark 10:33-34"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 16:1-4", "title": "Who will roll away the stone?" },
+        {
+          "type": "context",
+          "title": "Spices for the dead",
+          "body": "The Sabbath ended at sundown on Saturday, so the women could buy spices that evening and set out at first light. Anointing a body with aromatic oils and spices was an act of love and honour for the dead, not an attempt to preserve it.\n\nThey came expecting a corpse. They had even worked out the practical problem of the stone, but not the possibility that it would not matter."
+        },
+        {
+          "type": "thread",
+          "title": "The first day of the week",
+          "body": "Every Gospel places the resurrection on the first day of the week, our Sunday. The earliest Christians began to gather on that day: Acts describes believers meeting \"On the first day of the week\" to break bread, and Revelation speaks of \"the Lord's day\".\n\nThe Sabbath still marked the end of the week. Sunday became the day the new creation began.",
+          "refs": ["Acts 20:7", "1 Corinthians 16:2", "Revelation 1:10"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 16:5-8", "title": "He has risen" },
+        {
+          "type": "word",
+          "title": "\"He has risen\"",
+          "term": "ēgerthē",
+          "lang": "Greek",
+          "gloss": "he has been raised; he has risen",
+          "body": "The verb is a passive form of *egeirō*, \"to raise\", and can be rendered \"He has been raised\". Greek often uses this form for simply getting up, so \"He has risen\" is also a fair translation.\n\nThe New Testament speaks both ways: Jesus rose, and God raised him. The young man's message is short. He is not here. Here is the place they laid him.",
+          "refs": ["Acts 2:24", "1 Corinthians 15:4"]
+        },
+        {
+          "type": "thread",
+          "title": "\"And Peter\"",
+          "body": "\"Go, tell His disciples and Peter.\" The last time Mark showed Peter, he was weeping in the high priest's courtyard after denying Jesus three times.\n\nNow he is singled out by name. Jesus had promised before the denials that he would go ahead of them to Galilee. The promise stands, and the one who failed most publicly is the one named. Paul later lists Peter, as Cephas, among the first to see the risen Jesus.",
+          "refs": ["Mark 14:28", "Mark 14:72", "1 Corinthians 15:5"]
+        },
+        {
+          "type": "context",
+          "title": "Women as the first witnesses",
+          "body": "In that culture a woman's testimony counted for less; Josephus records that women were not accepted as witnesses in Jewish courts. Someone inventing a resurrection story to persuade people would hardly make women its first witnesses.\n\nAll four Gospels do exactly that. The most natural explanation is that this is simply what happened, and the church remembered it even when it was inconvenient."
+        },
+        {
+          "type": "context",
+          "title": "Ending in fear",
+          "body": "Verse 8 ends with the women fleeing, saying nothing, \"for they were afraid\". Throughout Mark, encounters with Jesus' power produce fear and astonishment, and the disciples are slow to understand.\n\nThe reader knows the silence did not last, or there would be no Gospel. Many think Mark ends here deliberately, leaving the reader at the empty tomb with the message: he is going ahead of you. Others think a final page was lost.",
+          "refs": ["Mark 4:41", "Matthew 28:8"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-04",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why is it significant that the message at the tomb is for \"His disciples and Peter\"?",
+          "options": [
+            "Peter was the only disciple who had stayed with Jesus to the end",
+            "Peter had denied Jesus three times, yet he is named and included in the promise",
+            "Peter was the one who had rolled the stone away",
+            "Peter had been away from Jerusalem and needed to be told separately"
+          ],
+          "answer": 1,
+          "explain": "Peter's last appearance in Mark was his weeping after the denials. The risen Jesus singles him out by name, keeping the promise he made before Peter failed."
+        }
+      ]
+    },
+    {
+      "id": "mark-16-05",
+      "slides": [
+        {
+          "type": "context",
+          "title": "Where does Mark end?",
+          "body": "The two oldest complete manuscripts of Mark, Codex Sinaiticus and Codex Vaticanus from the fourth century, end at verse 8. Eusebius and Jerome both noted that many Greek copies they knew ended there.\n\nThe great majority of later manuscripts include verses 9 to 20. These verses are early: Irenaeus, writing around AD 180, quotes verse 19 as from Mark. Many scholars think they were written by someone other than Mark, drawing on the other Gospels and Acts."
+        },
+        {
+          "type": "context",
+          "title": "Two endings in brackets",
+          "body": "A few manuscripts add a short paragraph instead of, or alongside, the longer ending. It is known as the shorter ending, and your translation prints it in brackets after verse 20.\n\nWhy might Mark have ended at verse 8? Some think he chose to; others think an ending was lost or never finished. Scholars remain divided, and good Christian readers hold each view."
+        },
+        {
+          "type": "context",
+          "title": "Reading the longer ending",
+          "body": "The church has read verses 9 to 20 for well over a thousand years, and they remain in most Bibles, marked so readers can see the situation.\n\nNo core Christian belief rests on them alone. The appearances, the commission and the ascension they describe are all told elsewhere in the New Testament. Read them as an early summary of what the church knew happened after the empty tomb.",
+          "refs": ["Matthew 28:18-20", "Acts 1:9"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-06",
+      "slides": [
+        { "type": "passage", "ref": "Mark 16:9-14", "title": "Appearances and unbelief" },
+        {
+          "type": "thread",
+          "title": "Told more fully elsewhere",
+          "body": "Each appearance here is reported at more length in another Gospel. John tells of Jesus meeting Mary Magdalene in the garden. Luke tells of two disciples walking to Emmaus, then of Jesus appearing to the eleven while they ate.\n\nLuke also mentions the seven demons cast out of Mary. This ending reads like a summary written for readers who already knew those stories.",
+          "refs": ["John 20:11-18", "Luke 24:13-16", "Luke 24:36-43", "Luke 8:2"]
+        },
+        {
+          "type": "context",
+          "title": "Slow to believe",
+          "body": "Three times in a few verses, people refuse to believe the report that Jesus is alive. Then Jesus himself reproaches the eleven for their \"hardness of heart\".\n\nIt fits the whole of Mark, where the disciples are repeatedly slow to understand. The first Christians were not credulous people eager to believe. They had to be convinced, against their own grief and doubt.",
+          "refs": ["Mark 6:52", "Mark 8:17"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 16:15-20", "title": "Go into all the world" },
+        {
+          "type": "word",
+          "title": "The gospel",
+          "term": "euangelion",
+          "lang": "Greek",
+          "gloss": "good news, a joyful announcement",
+          "body": "The word that opened Mark's book now closes this ending: \"preach the gospel to all creation.\" In the Greek world *euangelion* was used for public announcements of good news, such as a victory. Isaiah had spoken of a messenger bringing good news of God's reign.\n\nJesus earlier said the gospel must first be preached to all the nations. Here that becomes a commission.",
+          "refs": ["Mark 1:1", "Isaiah 52:7", "Mark 13:10"]
+        },
+        {
+          "type": "misread",
+          "title": "Handling snakes",
+          "body": "A small number of churches, mostly in the Appalachian region of the United States since the early 1900s, handle venomous snakes in worship on the basis of verse 18. People have died doing it.\n\nNothing here commands believers to test God. Jesus refused to throw himself from the temple, saying \"YOU SHALL NOT PUT THE LORD YOUR GOD TO THE TEST.\" In Acts, Paul survives a viper's bite by accident, not by choice.",
+          "refs": ["Luke 4:12", "Acts 28:3-5"]
+        },
+        {
+          "type": "thread",
+          "title": "At the right hand of God",
+          "body": "\"He was received up into heaven and sat down at the right hand of God.\" This is the scene Jesus promised the high priest at his trial, drawing on Psalm 110.\n\nActs tells the ascension more fully. The creeds confess it in nearly the same words: he ascended into heaven and is seated at the right hand of the Father.",
+          "refs": ["Psalms 110:1", "Mark 14:62", "Acts 1:9-11"]
+        }
+      ]
+    },
+    {
+      "id": "mark-16-08",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Which statement fairly describes Mark 16:9–20?",
+          "options": [
+            "It is found in every ancient manuscript of Mark",
+            "It is missing from the oldest complete manuscripts, but it is early and long read by the church",
+            "It was written in the Middle Ages and contradicts the other Gospels",
+            "It is the only place the New Testament mentions the ascension"
+          ],
+          "answer": 1,
+          "explain": "The oldest complete copies end at 16:8, yet the longer ending was known by the second century and has been read by the church ever since. What it reports is also told elsewhere in the New Testament."
+        }
+      ]
+    },
+    {
+      "id": "mark-16-09",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "\"He is going ahead of you to Galilee; there you will see Him.\" The women went to the tomb expecting an ending. Where might the risen Jesus be going ahead of you?"
+        }
+      ]
+    },
+    {
+      "id": "mark-16-10",
+      "slides": [
+        {
+          "type": "story",
+          "title": "Looking back over Mark",
+          "body": "Mark began with a title: \"The beginning of the gospel of Jesus Christ, the Son of God.\" Then he showed it. A man who calms storms, forgives sins, heals and feeds crowds. A question at the midpoint: \"But who do you say that I am?\"\n\nThen the surprise. This Messiah goes to Jerusalem to die, \"to give His life a ransom for many.\" At the cross, a Roman soldier finally says what the first line claimed.",
+          "refs": ["Mark 1:1", "Mark 8:29", "Mark 10:45", "Mark 15:39"]
+        },
+        {
+          "type": "story",
+          "title": "Only the beginning",
+          "body": "Mark called his whole book \"the beginning\" of the gospel. The story does not close neatly. It stops at an empty tomb, with a message to go to Galilee, where it all started.\n\nThe rest of the New Testament tells how the frightened witnesses became bold. Mark hands the story on to every reader with the same call Jesus gave at the start: follow me.",
+          "refs": ["Mark 1:14-17", "Mark 8:34", "Mark 16:7"]
+        }
+      ]
+    }
+  ]
+}
