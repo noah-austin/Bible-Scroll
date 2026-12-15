@@ -47,5 +47,15 @@ for b in books:
             m = re.search(r'(?:(?<!\d) |(?<=[\]\"\.\?\!]))%d (?=\S)' % (n + 1), t)
             if not m: break
             ch[n] = re.sub(r'\s+\]$', '', t[:m.start()].strip()); ch[n + 1] = t[m.end():].strip(); fixed += 1
+# The source PDF has a few displaced or damaged line fragments. Known ones are patched here;
+# anything quoted from a book for the first time should still be proofread against a printed NASB.
+def patch(b, c, v, old, new):
+    assert old in books[b][c][v], (b, c, v)
+    books[b][c][v] = books[b][c][v].replace(old, new).strip()
+patch('Mark', 14, 28, ' how to betray Him at an opportune time.', '')
+patch('Mark', 14, 11, 'And he {began} seeking', 'And he {began} seeking how to betray Him at an opportune time.')
+patch('Matthew', 10, 42, ' upon it}', '')
+patch('Psalms', 71, 5, 'O Lord GOD, You are}', 'O Lord GOD, {You are}')
+patch('Lamentations', 2, 2, 'brought them}', 'brought {them}')
 json.dump(books, open(out, 'w'), ensure_ascii=False)
 print('repaired splits', fixed, 'total', sum(len(c) for b in books.values() for c in b.values()))
