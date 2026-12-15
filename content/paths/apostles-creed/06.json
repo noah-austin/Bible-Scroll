@@ -1,0 +1,132 @@
+{
+  "title": "The Holy Spirit and the church",
+  "cards": [
+    {
+      "id": "apostles-creed-06-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "I believe in the Holy Spirit",
+          "body": "The Holy Spirit is not a force or an influence but a person, fully God with the Father and the Son. He teaches, guides, speaks and can be grieved. Jesus calls him \"another Helper\", one like himself. When Ananias lied to the Holy Spirit, Peter told him he had lied to God.",
+          "refs": ["John 14:16-17", "John 16:13-14", "Ephesians 4:30", "Acts 5:3-4", "Matthew 28:19"]
+        },
+        {
+          "type": "word",
+          "title": "Wind, breath, Spirit",
+          "term": "pneuma",
+          "lang": "Greek",
+          "gloss": "wind, breath, spirit",
+          "body": "Greek *pneuma*, like Hebrew *ruach*, can mean wind, breath or spirit; context decides. Jesus plays on this with Nicodemus: the wind blows where it wishes, and so it is with everyone born of the Spirit. The Spirit is God's own life-breath, unseen but known by what he does.",
+          "refs": ["John 3:5-8", "Genesis 2:7"]
+        },
+        {
+          "type": "thread",
+          "title": "From the waters to Pentecost",
+          "body": "The Spirit of God moves over the waters in the Bible's second verse. In the Old Testament he comes upon particular leaders and prophets. Ezekiel and Joel promise a day when God will put his Spirit within his people and pour it out on all mankind. At Pentecost, Peter announces that the day has come.",
+          "refs": ["Genesis 1:2", "Ezekiel 36:26-27", "Joel 2:28-29", "Acts 2:1-4"]
+        },
+        {
+          "type": "history",
+          "title": "Constantinople, 381",
+          "body": "After Nicaea, some accepted that the Son is fully God but denied it of the Spirit. The Council of Constantinople in 381 answered by enlarging the Nicene Creed: the Spirit is \"the Lord, the giver of life\", worshipped and glorified together with the Father and the Son. A later Western addition, that the Spirit proceeds from the Father \"and the Son\", still divides East and West."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-06-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "What the Spirit does",
+          "body": "The Spirit gives new birth, so that people come alive to God. He lives within believers and will one day raise their mortal bodies. He grows his fruit in them: love, joy, peace and the rest. He gives gifts to each for the common good. Christians differ on some gifts, but all confess the Giver.",
+          "refs": ["John 3:5-8", "Romans 8:9-11", "Galatians 5:22-23", "1 Corinthians 12:4-7"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-06-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The holy catholic church",
+          "body": "The church is the people God gathers through Christ, from every nation and every age. It is *holy* because God has set it apart for himself, not because its members are faultless; Christ is still making it holy. It is *catholic* because it is universal: one body of Christ, whole and present wherever he is confessed.",
+          "refs": ["Ephesians 1:22-23", "Ephesians 5:25-27", "1 Peter 2:9", "Revelation 7:9"]
+        },
+        {
+          "type": "word",
+          "title": "What catholic means",
+          "term": "katholikos",
+          "lang": "Greek",
+          "gloss": "universal, general, whole",
+          "body": "*Catholic* comes from the Greek phrase *kath' holou*, \"according to the whole\". It means universal or whole. The word does not appear in the New Testament, but Christians used it from the early second century to speak of the whole church spread through the world, as distinct from a single local congregation."
+        },
+        {
+          "type": "quote",
+          "text": "Wherever the bishop shall appear, there let the multitude [of the people] also be; even as, wherever Jesus Christ is, there is the Catholic Church.",
+          "author": "Ignatius of Antioch",
+          "work": "Letter to the Smyrnaeans",
+          "location": "Chapter 8",
+          "year": "c. 110",
+          "body": "The earliest surviving use of the phrase \"catholic church\", written by Ignatius on his way to martyrdom in Rome. From the Ante-Nicene Fathers translation."
+        },
+        {
+          "type": "context",
+          "title": "One phrase, several readings",
+          "body": "Roman Catholics use *catholic* for the universal church and as their own name, holding that Christ's church subsists in communion with the bishop of Rome. The Orthodox see their communion as the one catholic church. Protestants who say the creed mean the whole company of believers; Lutherans have long said *holy Christian church*, and some churches say *holy universal church*. All confess one church; they differ on where its fullness is found."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-06-04",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The communion of saints",
+          "body": "In the New Testament, *saints* means all God's holy people, not a spiritual elite; Paul writes to the whole church at Corinth as saints by calling. *Communion* means sharing. Believers share in Christ, and so in one another: in fellowship, prayer, gifts, burdens and even possessions.",
+          "refs": ["1 Corinthians 1:2", "Acts 2:42-45", "1 John 1:3", "Galatians 6:2"]
+        },
+        {
+          "type": "word",
+          "title": "Fellowship as shared life",
+          "term": "koinōnia",
+          "lang": "Greek",
+          "gloss": "fellowship, sharing, participation",
+          "body": "*Koinōnia* is the word behind \"fellowship\" in Acts 2 and 1 John 1. Its root idea is having something in common. Paul uses it for sharing in the body and blood of Christ at the Lord's table, and for the Philippians' partnership in the gospel. Fellowship in the New Testament is a shared life, not merely friendliness.",
+          "refs": ["Acts 2:42", "1 Corinthians 10:16", "Philippians 1:5"]
+        },
+        {
+          "type": "history",
+          "title": "A later phrase, read in more than one way",
+          "body": "This phrase is one of the latest additions to the creed, appearing around 400. The Latin *sanctorum communio* can mean fellowship of holy people or sharing in holy things, the sacraments; both readings have long histories. Hebrews pictures believers surrounded by a great cloud of witnesses. Catholics and Orthodox ask the departed saints for their prayers; most Protestants do not, but affirm one church in heaven and on earth.",
+          "refs": ["Hebrews 12:1", "Hebrews 12:22-24"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-06-05",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "What does \"catholic\" mean in the Apostles' Creed?",
+          "options": [
+            "Belonging to the city of Rome",
+            "Universal, the whole church everywhere",
+            "Holy and without fault",
+            "Founded by the twelve apostles"
+          ],
+          "answer": 1,
+          "explain": "Catholic comes from the Greek for \"according to the whole\". Its earliest surviving use for the church is in Ignatius of Antioch around 110. Christians differ on where the one universal church is most fully found, but all who say the creed confess it."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-06-06",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Think of one believer, near or far, living or departed, whose faith has shaped yours. Thank God for them by name, and ask what you might share with someone else this week."
+        }
+      ]
+    }
+  ]
+}

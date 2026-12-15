@@ -19,7 +19,7 @@
         {
           "type": "person",
           "title": "Pontius Pilate",
-          "body": "Pilate governed Judea for Rome from about AD 26 to 36. In 1961 archaeologists at Caesarea Maritima found a stone inscription bearing his name and his title, prefect.\n\nThe Jewish writers Philo and Josephus describe him as harsh and provocative toward Jewish sensibilities. Luke mentions Galileans whose blood he mingled with their sacrifices. He is the one figure named in the creeds besides Jesus and Mary.",
+          "body": "Pilate governed Judea for Rome from about AD 26 to 36. In 1961 archaeologists at Caesarea Maritima found a stone inscription bearing his name and his title, prefect.\n\nThe Jewish writers Philo and Josephus describe him as harsh and provocative toward Jewish sensibilities. Luke mentions Galileans whose blood he mingled with their sacrifices. Besides Jesus, he and Mary are the only people named in the Apostles' and Nicene Creeds.",
           "refs": ["Luke 13:1"]
         },
         {
@@ -40,13 +40,13 @@
         {
           "type": "person",
           "title": "Barabbas",
-          "body": "His name is Aramaic for \"son of the father\". Some manuscripts of Matthew give his full name as Jesus Barabbas, though most do not.\n\nMark describes him as one of the insurrectionists who had committed murder in an uprising. He represents the kind of armed deliverance that Jesus refused. The crowd is offered both, and chooses the rebel. The guilty man walks free, and the innocent one takes his place.",
-          "refs": ["Matthew 27:16-17"]
+          "body": "His name is Aramaic for \"son of the father\". Some manuscripts of Matthew give his full name as Jesus Barabbas, though most do not.\n\nMark says he was held with rebels who had committed murder in an uprising; Luke says he was in prison for insurrection and murder. He represents the kind of armed deliverance that Jesus refused. The crowd is offered both, and chooses the rebel. The guilty man walks free, and the innocent one takes his place.",
+          "refs": ["Matthew 27:16-17", "Luke 23:19"]
         },
         {
           "type": "context",
           "title": "The Passover release",
-          "body": "No source outside the Gospels describes this custom of releasing a prisoner at the feast, and historians assess it differently. All four Gospels report it, and John adds that it was a custom at Passover.\n\nMark notes that Pilate saw through the priests' motive. He knew they had handed Jesus over \"because of envy\". Knowing that, he still let the crowd decide.",
+          "body": "No source outside the Gospels describes this custom of releasing a prisoner at the feast, and historians assess it differently. All four Gospels report Barabbas's release, and John too calls it a custom at Passover.\n\nMark notes that Pilate saw through the priests' motive. He knew they had handed Jesus over \"because of envy\". Knowing that, he still let the crowd decide.",
           "refs": ["John 18:39"]
         }
       ]
@@ -121,7 +121,7 @@
         {
           "type": "thread",
           "title": "Scenes from Psalm 22",
-          "body": "Psalm 22 is David's lament of a righteous sufferer. In it, enemies \"wag the head\" and taunt him to let the Lord rescue him; they \"divide my garments\" and \"cast lots\".\n\nMark does not stop to point out these echoes in the soldiers' dice or the passers-by's heads. He tells the scene in the psalm's own colours and trusts readers who know their Scriptures to notice.",
+          "body": "Psalm 22 is David's lament of a righteous sufferer. In it, enemies \"wag the head\" and taunt him to let the Lord rescue him; they \"divide my garments\" and \"cast lots\".\n\nMark does not stop to point out these echoes in the soldiers' lots or the passers-by's wagging heads. He tells the scene in the psalm's own colours and trusts readers who know their Scriptures to notice.",
           "refs": ["Psalms 22:7-8", "Psalms 22:18", "Mark 15:24"]
         },
         {
@@ -139,7 +139,7 @@
         {
           "type": "thread",
           "title": "My God, my God",
-          "body": "Jesus cries out in Aramaic the first line of Psalm 22. It is a real cry of abandonment, and it should not be softened.\n\nYet it is also a prayer from Scripture, addressed to \"My God\". The psalm that begins in desolation ends with all the families of the nations worshipping the Lord. The midday darkness recalls Amos, who warned of a day when God would make the sun go down at noon.",
+          "body": "Jesus cries out in Aramaic the first line of Psalm 22. It is a real cry of abandonment, and it should not be softened.\n\nYet it is also a prayer from Scripture, addressed to \"My God\". The psalm that begins in desolation goes on to picture all the families of the nations worshipping the Lord. The midday darkness recalls Amos, who warned of a day when God would make the sun go down at noon.",
           "refs": ["Psalms 22:1", "Psalms 22:27-28", "Amos 8:9"]
         },
         {
@@ -166,7 +166,7 @@
         {
           "type": "person",
           "title": "The women from Galilee",
-          "body": "The men have fled, but these women have followed Jesus since Galilee and do not leave now. Mary Magdalene was from Magdala, on the Sea of Galilee; Luke says Jesus had freed her from seven demons.\n\nThey watch him die, watch where he is buried, and come to the tomb on Sunday. Mark's account of the death, burial and empty tomb rests on the same eyewitnesses.",
+          "body": "The men have fled, but these women have followed Jesus since Galilee and do not leave now. Mary Magdalene was from Magdala, on the Sea of Galilee; Luke says Jesus had freed her from seven demons.\n\nThey watch him die, watch where he is buried, and come to the tomb on Sunday. Mark names them at all three scenes: the same witnesses saw the death, the burial and the empty tomb.",
           "refs": ["Luke 8:2", "Mark 15:47", "Mark 16:1"]
         },
         {
