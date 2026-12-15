@@ -1,0 +1,224 @@
+{
+  "title": "Mark 4 · Seeds and a storm",
+  "cards": [
+    {
+      "id": "mark-04-01",
+      "slides": [
+        {
+          "type": "context",
+          "title": "Mark slows down to teach",
+          "body": "Mark tells us often that Jesus taught, but rarely records long stretches of what he said. Chapter 4 is one of only two extended teaching sections in the Gospel; the other is chapter 13.\n\nAlmost all of it is about seeds, soil and growth, and about how to hear. Then the chapter ends on the water, with a question about who Jesus is.",
+          "refs": ["Mark 13:1-5"]
+        },
+        {
+          "type": "word",
+          "title": "What is a parable?",
+          "term": "parabolē",
+          "lang": "Greek",
+          "gloss": "comparison, illustration, parable",
+          "body": "A *parabolē* sets one thing beside another so that the first sheds light on the second. In the Greek Old Testament it translates the Hebrew *mashal*, a broad word covering proverbs, riddles and pointed sayings.\n\nSo Jesus's parables are not just pleasant illustrations. They are often riddles that invite the hearer to lean in, ask, and decide."
+        }
+      ]
+    },
+    {
+      "id": "mark-04-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:1-4", "title": "A sower went out" },
+        {
+          "type": "context",
+          "title": "A boat for a pulpit",
+          "body": "The crowd is so large that Jesus teaches from a boat a little way offshore, with the people on the land. Sitting was the normal posture for a teacher.\n\nThe story he tells would have been familiar to everyone listening. Seed was scattered by hand across a field. Paths ran through and beside fields, trodden hard by feet, where seed simply lay on the surface for birds to take."
+        }
+      ]
+    },
+    {
+      "id": "mark-04-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:5-9", "title": "Four kinds of ground" },
+        {
+          "type": "thread",
+          "title": "Listen",
+          "body": "The parable opens with “Listen” and closes with “He who has ears to hear, let him hear.”\n\nIsrael's central confession began the same way: “Hear, O Israel.” And the prophets lamented a people who had ears but did not hear. The parable of the soils is, before anything else, a parable about hearing.",
+          "refs": ["Deuteronomy 6:4", "Jeremiah 5:21"]
+        },
+        {
+          "type": "context",
+          "title": "Thirty, sixty, a hundred",
+          "body": "Three soils fail, but the story doesn't end in failure. The good soil produces a harvest that grows as the sentence goes on: thirty, sixty, a hundredfold.\n\nIn Genesis, Isaac reaps a hundredfold in a single year, and the text adds that the Lord blessed him. A hundredfold harvest is a picture of God's abundant blessing, more than the farmer's work alone could explain.",
+          "refs": ["Genesis 26:12"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-04",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:10-13", "title": "The secret of the kingdom" },
+        {
+          "type": "word",
+          "title": "Mystery, not puzzle",
+          "term": "mystērion",
+          "lang": "Greek",
+          "gloss": "secret, mystery; something hidden that God makes known",
+          "body": "In the New Testament a *mystērion* is not a puzzle to be cracked by cleverness. It is something hidden in God's purposes that he chooses to reveal.\n\nThe disciples haven't figured anything out; they still misunderstand. The secret “has been given” to them. Here the secret is that God's kingdom is arriving in Jesus, in a form few expected.",
+          "refs": ["Romans 16:25-26"]
+        },
+        {
+          "type": "misread",
+          "title": "Does Jesus hide the truth on purpose?",
+          "body": "Jesus quotes Isaiah's commission, where the prophet is told his preaching will harden a people already set against God. Parables work the same way: they open up to those who come close and ask, and stay closed to those who keep their distance.\n\nNote who counts as an insider here: not the elite, but whoever gathers around Jesus with the Twelve and asks.",
+          "refs": ["Isaiah 6:9-10", "Mark 4:33-34"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:14-20", "title": "The soils explained" },
+        {
+          "type": "word",
+          "title": "Falling away",
+          "term": "skandalizō",
+          "lang": "Greek",
+          "gloss": "to cause to stumble; (passive) to fall away",
+          "body": "The rocky-ground hearers receive the word with joy, but when trouble comes, they “fall away.”\n\nMark uses this verb again on the night of Jesus's arrest: “You will all fall away.” Peter insists he won't. The parable's warning lands on the disciples themselves. Yet the story doesn't end there, which is part of Mark's good news.",
+          "refs": ["Mark 14:27-29"]
+        },
+        {
+          "type": "thread",
+          "title": "Choked by riches",
+          "body": "The thorny ground is a quieter failure. No persecution, just worries, the deceitfulness of riches, and desires for other things, until the word becomes unfruitful.\n\nMark later shows a living example: a man who eagerly asks Jesus about eternal life, then goes away grieving, because he owned much property. The thorns didn't stop him hearing. They stopped him following.",
+          "refs": ["Mark 10:17-22"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "In Jesus's explanation, what marks the good soil?",
+          "options": [
+            "It hears the word with no trouble or opposition",
+            "It hears the word, accepts it and bears fruit",
+            "It understands every parable immediately",
+            "It receives the word with great joy"
+          ],
+          "answer": 1,
+          "explain": "The rocky ground also receives the word with joy. What sets the good soil apart is that it accepts the word and goes on to bear fruit."
+        }
+      ]
+    },
+    {
+      "id": "mark-04-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:21-25", "title": "A lamp and a measure" },
+        {
+          "type": "word",
+          "title": "Under a basket",
+          "term": "modios",
+          "lang": "Greek",
+          "gloss": "a dry measure for grain, roughly 8 to 9 litres; the container used for it",
+          "body": "The “basket” is a *modios*, a word borrowed from the Latin *modius*, a standard measure for grain. Every household would have had one.\n\nNo one lights a small clay oil lamp and then covers it with the grain measure. Whatever is hidden for now, in parables and in Jesus's command to keep quiet, is meant to come out into the light.",
+          "refs": ["Mark 9:9"]
+        },
+        {
+          "type": "context",
+          "title": "Measure for measure",
+          "body": "In Matthew and Luke, the saying about measure concerns judging others. In Mark it sits in a chapter about hearing, so it concerns how we listen.\n\nThose who listen attentively and take the word in are given more understanding. Those who shrug it off lose even what they seemed to have. Hearing well is not passive. It grows or shrinks with use.",
+          "refs": ["Matthew 7:1-2", "Luke 6:37-38"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-08",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:26-29", "title": "The seed grows by itself" },
+        {
+          "type": "word",
+          "title": "By itself",
+          "term": "automatos",
+          "lang": "Greek",
+          "gloss": "by itself, of its own accord",
+          "body": "The soil produces crops *automatē*, “by itself.” The same word describes the prison gate that opened of its own accord for Peter in Acts. English “automatic” comes from it.\n\nThis parable appears only in Mark. The farmer sows and sleeps; he does not understand how the seed grows. God's kingdom grows by God's power, not by human effort or anxious supervision.",
+          "refs": ["Acts 12:10"]
+        },
+        {
+          "type": "thread",
+          "title": "Put in the sickle",
+          "body": "The parable ends with the farmer putting in the sickle, “because the harvest has come.” The wording echoes the prophet Joel: “Put in the sickle, for the harvest is ripe.”\n\nIn Joel the harvest is God's final judgement of the nations. Jesus's quiet farm story ends with a reminder that the growth now hidden is heading toward a day of reckoning.",
+          "refs": ["Joel 3:13"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-09",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:30-34", "title": "The mustard seed" },
+        {
+          "type": "objection",
+          "title": "The mustard seed isn't the smallest seed",
+          "body": "True: botanists know of smaller seeds, such as some orchids. But Jesus is not giving a botany lesson. He speaks of seeds sown in the soil, as his hearers knew them, and the mustard seed was proverbial for tininess; he uses it that way elsewhere for small faith.\n\nThe point is the contrast. From almost nothing comes a plant that can grow taller than a person.",
+          "refs": ["Matthew 17:20"]
+        },
+        {
+          "type": "thread",
+          "title": "Birds in the branches",
+          "body": "Jesus's closing image borrows Old Testament language. In Ezekiel, God plants a tender sprig that becomes a great cedar where birds of every kind nest. In Daniel, a vast tree sheltering birds stands for a great empire.\n\nJesus chooses a garden shrub rather than a cedar. God's kingdom starts small and humble, and still becomes a shelter for many.",
+          "refs": ["Ezekiel 17:22-24", "Daniel 4:10-12"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-10",
+      "slides": [
+        { "type": "passage", "ref": "Mark 4:35-41", "title": "Wind and waves obey" },
+        {
+          "type": "context",
+          "title": "Sudden storms",
+          "body": "The Sea of Galilee lies about 700 feet (over 200 metres) below sea level, ringed by hills. Winds can funnel down onto it and whip up violent storms with little warning.\n\nSeveral of the disciples were experienced fishermen who knew this lake well. When they think they are going to die, the storm is no ordinary squall."
+        },
+        {
+          "type": "word",
+          "title": "Muzzled",
+          "term": "phimoō",
+          "lang": "Greek",
+          "gloss": "to muzzle; to silence",
+          "body": "“Hush, be still” uses a verb that literally means to muzzle, as with an ox. Jesus also rebukes the wind.\n\nBoth words appeared before, in the Capernaum synagogue: Jesus rebuked the unclean spirit and told it to be quiet, using the same verb. He speaks to the storm as he spoke to the demon, as one with authority over forces that threaten his people.",
+          "refs": ["Mark 1:25", "1 Timothy 5:18"]
+        },
+        {
+          "type": "thread",
+          "title": "Who stills the sea?",
+          "body": "In the Old Testament, ruling the sea belongs to God. The psalms praise the Lord who stills the waves and brings frightened sailors to their haven.\n\nThe story also echoes Jonah: a sleeping man in a storm, terrified sailors, a sudden calm, and then an even greater fear. The disciples' closing question is the right one, and Mark has been answering it since verse one.",
+          "refs": ["Psalms 107:23-30", "Psalms 89:9", "Jonah 1:4-16"]
+        }
+      ]
+    },
+    {
+      "id": "mark-04-11",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why would Jesus calming the sea have raised the question “Who then is this?”",
+          "options": [
+            "Fishermen believed only prophets could predict the weather",
+            "In the Old Testament, it is God who rules and stills the sea",
+            "No one had ever crossed the lake at night before",
+            "Jesus had told them he could not swim"
+          ],
+          "answer": 1,
+          "explain": "The psalms praise the Lord as the one who stills the storm. Jesus does what Scripture says God does, which is why the disciples end more afraid than before."
+        }
+      ]
+    },
+    {
+      "id": "mark-04-12",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "“Teacher, do You not care that we are perishing?” Is there a storm in your life where you have asked something similar? What would it mean to bring that question to him honestly?"
+        }
+      ]
+    }
+  ]
+}

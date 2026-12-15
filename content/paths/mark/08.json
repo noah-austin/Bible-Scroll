@@ -1,0 +1,245 @@
+{
+  "title": "Mark 8 · Who do you say that I am?",
+  "cards": [
+    {
+      "id": "mark-08-01",
+      "slides": [
+        {
+          "type": "story",
+          "title": "The turning point of Mark",
+          "body": "Since chapter 1, Mark's story has been driven by one question: who is this man? Chapter 8 is where it comes to a head.\n\nFirst comes another feeding, a demand for a sign, and disciples who still cannot see. Then, near Caesarea Philippi, Peter finally says it: You are the Christ. And at once Jesus begins to speak of a cross. From here on, the road leads to Jerusalem."
+        }
+      ]
+    },
+    {
+      "id": "mark-08-02",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:1-5", "title": "Again, a hungry crowd" },
+        {
+          "type": "context",
+          "title": "A second feeding, on the Gentile side",
+          "body": "This feeding follows Jesus' journey through Tyre, Sidon and the Decapolis, so many interpreters think this crowd was largely Gentile. Mark notes that some “have come from a great distance.”\n\nIf so, the pattern of chapter 7 continues. The children were fed first, by the Jewish shore. Now bread is given on the other side of the lake as well.",
+          "refs": ["Mark 7:31", "Mark 7:27-28"]
+        },
+        {
+          "type": "context",
+          "title": "“Where will anyone find bread?”",
+          "body": "The disciples' question can seem impossible after they watched five thousand fed with five loaves. Some have suggested Mark simply recorded two versions of one event, but he himself treats them as two, and Jesus later asks about both.\n\nMark seems to want the reader to feel the disciples' slowness. It is a slowness many readers recognise in themselves.",
+          "refs": ["Mark 8:19-20"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-03",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:6-10", "title": "Seven loaves, seven baskets" },
+        {
+          "type": "word",
+          "title": "Two kinds of basket",
+          "term": "spyris",
+          "lang": "Greek",
+          "gloss": "a basket, often a large one",
+          "body": "After the five thousand, the leftovers filled twelve *kophinoi*, a common word for a carrying basket. Here they fill seven *spyrides*, larger baskets. Acts uses *spyris* for the basket that lowered Paul over the wall of Damascus.\n\nMark keeps the two words distinct, and so does Jesus when He quizzes the disciples later. The details are meant to be remembered.",
+          "refs": ["Acts 9:25", "Mark 8:19-20"]
+        },
+        {
+          "type": "thread",
+          "title": "He gave thanks and broke them",
+          "body": "At the first feeding Jesus “blessed” the food; here He “gave thanks.” At the Last Supper Mark uses both: a blessing over the bread, thanks over the cup.\n\nThe Greek verb for giving thanks is the root of the later word *Eucharist*. These wilderness meals point forward to the table where Jesus gives Himself.",
+          "refs": ["Mark 6:41", "Mark 14:22-23"]
+        },
+        {
+          "type": "context",
+          "title": "Where was Dalmanutha?",
+          "body": "No one knows. Dalmanutha is mentioned nowhere else in ancient literature, and Matthew's parallel names Magadan instead. Some manuscripts of Mark have other names.\n\nIt was evidently somewhere on the shore of the Sea of Galilee, probably on the western, Jewish side, since Pharisees are there to meet Jesus.",
+          "refs": ["Matthew 15:39"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-04",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:11-13", "title": "No sign for this generation" },
+        {
+          "type": "thread",
+          "title": "Testing God in the wilderness",
+          "body": "In the wilderness Israel “tested the LORD, saying, ‘Is the LORD among us, or not?’” The psalms remember that generation for putting God to the test by demanding food.\n\nNow, just after bread in the wilderness, Pharisees demand a sign “to test Him.” Mark uses the same verb for Satan testing Jesus in chapter 1. Jesus' deep sigh says how He feels about it.",
+          "refs": ["Exodus 17:7", "Psalms 78:18", "Psalms 95:10", "Mark 1:13"]
+        },
+        {
+          "type": "context",
+          "title": "Why refuse a sign?",
+          "body": "Jesus has healed, fed and set free. The Pharisees want something more: a sign “from heaven,” proof on their terms.\n\nIn Mark, Jesus never performs a wonder to win a debate. Proof that is demanded as a condition of trust is not faith. Matthew's version adds that the only sign given will be the sign of Jonah, pointing to the resurrection.",
+          "refs": ["Matthew 16:4"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-05",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:14-21", "title": "Do you not yet understand?" },
+        {
+          "type": "context",
+          "title": "The leaven of the Pharisees and Herod",
+          "body": "Leaven, a lump of fermented dough, works silently through a whole batch. Scripture often uses it as a picture of a small influence that spreads, usually for ill.\n\nMatthew explains this leaven as the Pharisees' teaching; Luke, as hypocrisy. In Mark it follows a demand for signs and comes after Herod's story, so it may point to the unbelief that wants proof or power instead of trust.",
+          "refs": ["1 Corinthians 5:6-7", "Matthew 16:12", "Luke 12:1"]
+        },
+        {
+          "type": "thread",
+          "title": "Eyes that do not see",
+          "body": "Jesus' question echoes Jeremiah and Ezekiel, who described a rebellious people with eyes that do not see and ears that do not hear.\n\nIn chapter 4 Jesus used similar words about “those who are outside.” Now He asks them of His own disciples. The insiders are in danger of becoming outsiders. Yet the question “Do you not yet understand?” leaves the door open.",
+          "refs": ["Jeremiah 5:21", "Ezekiel 12:2", "Mark 4:11-12"]
+        },
+        {
+          "type": "context",
+          "title": "One loaf in the boat",
+          "body": "The disciples worry that they have only one loaf. Jesus answers by making them count the baskets: twelve, then seven.\n\nThe arithmetic is the point. They are in a boat with the one who fed thousands twice, with more left over than they started with. Bread is not their problem. Not seeing who is with them is.",
+          "refs": ["Mark 6:52"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why does Jesus ask the disciples how many baskets were left over?",
+          "options": [
+            "To find out whether any bread was still available",
+            "To remind them who He is, so they stop worrying about having one loaf",
+            "To teach them to avoid wasting food",
+            "To prove that the Pharisees had taken the leftovers"
+          ],
+          "answer": 1,
+          "explain": "The disciples fret about bread while sitting next to the one who fed thousands twice. Jesus' question presses them to understand what those feedings revealed."
+        }
+      ]
+    },
+    {
+      "id": "mark-08-07",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:22-26", "title": "Men like trees, walking" },
+        {
+          "type": "misread",
+          "title": "A healing that needed a second try?",
+          "body": "This is the only healing in the Gospels that happens in two stages, and some read it as Jesus' power falling short. But Mark has just shown Him calming storms and raising the dead.\n\nThe placement is the clue. Disciples who “do not see” come next to a man who sees partly, then clearly. In the next scene Peter will see who Jesus is, but not yet clearly what that means.",
+          "refs": ["Mark 8:18", "Mark 8:29-33"]
+        },
+        {
+          "type": "context",
+          "title": "Two blind men frame the road",
+          "body": "Mark places one healing of a blind man here and another, blind Bartimaeus at Jericho, at the end of chapter 10. Between them comes the journey to Jerusalem, with three predictions of Jesus' death and the disciples' repeated failure to grasp them.\n\nBartimaeus, once healed, follows Jesus “on the road.” Sight, in Mark, means following.",
+          "refs": ["Mark 10:46-52"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-08",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:27-30", "title": "Who do you say that I am?" },
+        {
+          "type": "story",
+          "title": "The hinge of the Gospel",
+          "body": "Everything in Mark has been building to this question. The crowds' answers are the same rumors Herod heard in chapter 6: John, Elijah, a prophet.\n\nPeter's confession is the high point of the first half of the Gospel, which opened by naming Jesus “Christ.” From here the story turns. Jesus heads toward Jerusalem, and the second half will show what kind of Christ He is.",
+          "refs": ["Mark 1:1", "Mark 6:14-15"]
+        },
+        {
+          "type": "word",
+          "title": "The Anointed One",
+          "term": "christos",
+          "lang": "Greek",
+          "gloss": "anointed one; Messiah",
+          "body": "*Christos* translates the Hebrew *mashiach*, “anointed.” In Israel, kings were anointed with oil, and the psalms speak of the LORD's Anointed. By Jesus' time many Jews hoped for an anointed king from David's line who would deliver Israel.\n\n“Christ” is not Jesus' surname. It is a claim about His office, and Peter is the first person in Mark to make it.",
+          "refs": ["1 Samuel 16:13", "Psalms 2:2"]
+        },
+        {
+          "type": "person",
+          "title": "Caesarea Philippi",
+          "body": "This city lay north of the Sea of Galilee, near one of the springs that feed the Jordan, at the foot of Mount Hermon. Herod the Great built a temple to Augustus in the area, and his son Philip rebuilt the town and named it for Caesar. The site also had a shrine to the Greek god Pan.\n\nIn a place full of claims about gods and emperors, Jesus asks who He is."
+        },
+        {
+          "type": "context",
+          "title": "Why keep it quiet?",
+          "body": "Peter is right, yet Jesus orders silence. Popular hopes for the Messiah often centred on a king who would drive out Rome.\n\nAnnounced publicly, “Christ” would be heard in those terms. Jesus will first show, starting in the very next verse, that His messiahship runs through suffering and death.",
+          "refs": ["Mark 8:31"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-09",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:31-33", "title": "The Son of Man must suffer" },
+        {
+          "type": "thread",
+          "title": "The Son of Man",
+          "body": "“Son of Man” is Jesus' favorite way of speaking about Himself. Its background is Daniel 7, where one like a son of man comes with the clouds and receives an everlasting kingdom.\n\nIn Mark, the Son of Man has authority to forgive sins, will come in glory, and yet “must suffer many things.” Jesus joins the glorious figure of Daniel to a path of rejection and death.",
+          "refs": ["Daniel 7:13-14", "Mark 2:10", "Mark 14:62"]
+        },
+        {
+          "type": "context",
+          "title": "Three predictions, one pattern",
+          "body": "This is the first of three times Jesus plainly predicts His death and resurrection. Each time the disciples misunderstand, and each time He teaches about what following Him means.\n\nHere Peter rebukes Him. After the second, they argue about who is greatest. After the third, James and John ask for the best seats in glory. The pattern shapes chapters 8 to 10.",
+          "refs": ["Mark 9:31-34", "Mark 10:33-37"]
+        },
+        {
+          "type": "context",
+          "title": "“Get behind Me, Satan”",
+          "body": "Peter is not called a demon. But in urging Jesus to avoid the cross, he is doing what Satan did in the wilderness: offering a path to glory without suffering.\n\n“Behind Me” is also where a disciple belongs. In the next verse Jesus invites anyone to come “after Me,” the same phrase in Greek. Peter's place is not in front, leading, but behind, following.",
+          "refs": ["Mark 1:13", "Matthew 4:8-10", "Mark 8:34"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-10",
+      "slides": [
+        { "type": "passage", "ref": "Mark 8:34-38", "title": "Take up your cross" },
+        {
+          "type": "misread",
+          "title": "“My cross to bear”",
+          "body": "People sometimes call any irritation “my cross to bear.” But in the Roman world a man carrying his cross was a condemned man on the way to his execution, as Simon of Cyrene would later be made to carry Jesus' cross.\n\nTaking up the cross means accepting loss, shame, even death, for Jesus' sake, choosing it in advance rather than enduring an annoyance.",
+          "refs": ["Mark 15:21"]
+        },
+        {
+          "type": "word",
+          "title": "Life and soul",
+          "term": "psychē",
+          "lang": "Greek",
+          "gloss": "life, soul, the self",
+          "body": "One Greek word stands behind both “life” in verse 35 and “soul” in verses 36 and 37. It can mean physical life, the inner person, or simply the self.\n\nRead with one word in mind, Jesus' logic is tight: clutch your life and lose it; give it up for Him and the gospel and keep it. Even the whole world is no fair price for the self."
+        },
+        {
+          "type": "thread",
+          "title": "Coming in glory",
+          "body": "The suffering Son of Man is also the one who will come “in the glory of His Father with the holy angels,” again echoing Daniel 7.\n\n“Adulterous” is prophetic language: Hosea and Jeremiah described Israel's unfaithfulness to God as adultery. The cross comes first, but it is not the end of the story. The one who goes to be rejected will be the final judge.",
+          "refs": ["Daniel 7:13-14", "Jeremiah 3:8", "Mark 13:26"]
+        }
+      ]
+    },
+    {
+      "id": "mark-08-11",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why did Jesus rebuke Peter so sharply right after his confession?",
+          "options": [
+            "Peter had called Him the Christ, which was false",
+            "Peter tried to turn Him away from the suffering He said He must undergo",
+            "Peter had told the crowds who Jesus was",
+            "Peter refused to go to Jerusalem"
+          ],
+          "answer": 1,
+          "explain": "Peter was right that Jesus is the Christ but wrong about what that meant. Rejecting the cross was setting his mind on human interests, not God's."
+        }
+      ]
+    },
+    {
+      "id": "mark-08-12",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Jesus asks His disciples, “But who do you say that I am?”\n\nSet aside what others say. How would you answer Him today, and what would following Him cost you this week?"
+        }
+      ]
+    }
+  ]
+}

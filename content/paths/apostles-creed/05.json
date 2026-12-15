@@ -1,0 +1,119 @@
+{
+  "title": "Risen, ascended, coming to judge",
+  "cards": [
+    {
+      "id": "apostles-creed-05-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "The third day he rose again",
+          "body": "On the third day God raised Jesus bodily from the dead. The tomb was empty, and he appeared to many, once to more than five hundred at a time. He was not a ghost or a memory: he showed his hands and feet, and ate fish in front of his disciples. The resurrection declared him the Son of God with power.",
+          "refs": ["1 Corinthians 15:3-8", "Luke 24:36-43", "John 20:24-29", "Romans 1:4"]
+        },
+        {
+          "type": "objection",
+          "title": "\"Dead people don't rise\"",
+          "body": "The ancient world agreed: Greeks thought bodily return absurd, and most Jews expected resurrection only at the end of history. Even some of Jesus's followers doubted at first. Yet most historians, skeptics included, accept that Jesus died by crucifixion and that his followers sincerely believed they had seen him alive. The question is what best explains that belief.",
+          "refs": ["Matthew 28:17", "Acts 17:31-32"]
+        },
+        {
+          "type": "history",
+          "title": "Why Christians meet on Sunday",
+          "body": "Jesus rose on the first day of the week, and from early on Christians gathered on that day. Revelation calls it \"the Lord's day\". Around 155, Justin Martyr described for the emperor how Christians met on Sunday to read the apostles' writings and the prophets, pray, and share bread and wine, because it was the day Jesus rose.",
+          "refs": ["John 20:1", "John 20:19", "Revelation 1:10"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-05-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "He ascended into heaven",
+          "body": "After appearing to his disciples over forty days, Jesus was taken up before their eyes, and a cloud hid him from view. *Heaven* here is not a distant region of space but God's own realm. Jesus did not shed his humanity when he went; a risen human being now reigns with God.",
+          "refs": ["Acts 1:3", "Acts 1:9-11", "Luke 24:50-53", "Ephesians 1:20-22"]
+        },
+        {
+          "type": "thread",
+          "title": "One like a son of man",
+          "body": "Daniel saw a vision of one like a son of man coming with the clouds of heaven to the Ancient of Days, and receiving an everlasting kingdom. On trial before the high priest, Jesus claimed those words for himself. The ascension is that scene seen from earth: the Son of Man going up to receive his kingdom.",
+          "refs": ["Daniel 7:13-14", "Mark 14:62"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-05-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Seated at the right hand",
+          "body": "The right hand of a king was the place of highest honour and authority. To say Jesus sits at the Father's right hand means he now reigns over all things. The image comes from Psalm 110, one of the Old Testament texts the New Testament quotes most often. From there, Paul says, he intercedes for us.",
+          "refs": ["Psalms 110:1", "Acts 2:32-36", "Ephesians 1:20-22", "Romans 8:34"]
+        },
+        {
+          "type": "thread",
+          "title": "The priest who sat down",
+          "body": "Hebrews notices a detail. In the temple, every priest stood daily, offering the same sacrifices again and again; there were no chairs for priests in the sanctuary. Christ, having offered one sacrifice for sins for all time, sat down. His sitting is a sign that the work is finished.",
+          "refs": ["Hebrews 10:11-14", "Hebrews 1:3"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-05-04",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "He will come to judge",
+          "body": "Jesus will return visibly and in glory, to judge all people and set the world right. Christians differ about the order of end-time events, but the creed states only what they hold in common: he will come, and he will judge. The phrase \"the living and the dead\" is taken straight from the New Testament.",
+          "refs": ["Acts 1:11", "Matthew 25:31-32", "Acts 10:42", "2 Timothy 4:1", "1 Peter 4:5"]
+        },
+        {
+          "type": "context",
+          "title": "The quick and the dead",
+          "body": "Older English versions say Christ will judge *the quick and the dead*. *Quick* is the old English word for \"alive\". It survives in phrases like \"cut to the quick\", meaning the living flesh under a nail. Modern versions simply say *the living and the dead*."
+        },
+        {
+          "type": "objection",
+          "title": "\"A God who judges is a God to fear\"",
+          "body": "The psalms treat God's coming judgement as good news: the trees sing for joy, because he is coming to judge the world in righteousness. For the oppressed, judgement means at last being heard. And the judge is the one who died for sinners. Jesus says the one who believes does not come into judgement but has passed from death to life.",
+          "refs": ["Psalms 96:10-13", "Psalms 98:9", "John 5:22-24", "Romans 8:33-34"]
+        },
+        {
+          "type": "word",
+          "title": "Our Lord, come",
+          "term": "marana tha",
+          "lang": "Aramaic",
+          "gloss": "Our Lord, come",
+          "body": "Paul ends 1 Corinthians with an Aramaic phrase left untranslated in his Greek letter: *Maranatha*. Most read it as a prayer, \"Our Lord, come\"; it can also be divided to mean \"our Lord has come\". It suggests that the earliest Aramaic-speaking believers already prayed to Jesus for his return. Revelation ends with the same prayer in Greek.",
+          "refs": ["1 Corinthians 16:22", "Revelation 22:20"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-05-05",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "In older English versions of the creed, what does \"the quick and the dead\" mean?",
+          "options": [
+            "The fast and the slow",
+            "The living and the dead",
+            "The saints and the sinners",
+            "Angels and humans"
+          ],
+          "answer": 1,
+          "explain": "Quick is old English for alive. The phrase comes almost word for word from Acts 10:42, 2 Timothy 4:1 and 1 Peter 4:5, where Christ is the one who will judge the living and the dead."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-05-06",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Jesus is seated at the Father's right hand, and Paul says he intercedes for us. Who or what would you most want him to be praying about for you today? Tell him."
+        }
+      ]
+    }
+  ]
+}

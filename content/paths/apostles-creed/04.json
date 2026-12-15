@@ -1,0 +1,140 @@
+{
+  "title": "Suffered, crucified, dead, buried, descended",
+  "cards": [
+    {
+      "id": "apostles-creed-04-01",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Suffered",
+          "body": "The creed leaps from Jesus's birth straight to his suffering, as if his whole life could be summed up there. He suffered in body and in soul: grief in Gethsemane, betrayal, mockery, flogging, the cross. Isaiah had described a servant \"pierced through for our transgressions\". The New Testament recognises Jesus in that servant.",
+          "refs": ["Isaiah 53:3-6", "Mark 14:33-36", "Hebrews 5:7-8", "1 Peter 2:21-24"]
+        },
+        {
+          "type": "history",
+          "title": "Truly, not seemingly",
+          "body": "Some early teachers, later called Docetists (from Greek *dokeō*, \"to seem\"), said Christ only appeared to have a body and only seemed to suffer. Around 110, Ignatius of Antioch wrote against them in his letter to the Trallians, insisting that Jesus was truly born, truly persecuted under Pontius Pilate, truly crucified, and truly died. The creed's plain verbs carry the same weight."
+        },
+        {
+          "type": "thread",
+          "title": "Come in the flesh",
+          "body": "The New Testament already faced this denial. John's first letter makes the test simple: every spirit that confesses Jesus Christ has come in the flesh is from God. A Saviour who only seemed human could only seem to save. The creed answers in the same spirit: born, suffered, crucified, dead.",
+          "refs": ["1 John 4:2-3", "John 1:14"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-02",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Under Pontius Pilate",
+          "body": "Besides Jesus, only two people are named in the creed: Mary and Pilate. Naming the Roman governor ties the gospel to a real place and a datable time. This is not myth set \"once upon a time\". Already in the New Testament, Pilate's name had a place in Christian confession.",
+          "refs": ["Luke 3:1-2", "Mark 15:15", "Acts 4:27", "1 Timothy 6:13"]
+        },
+        {
+          "type": "history",
+          "title": "Pilate in the record",
+          "body": "Pontius Pilate governed Judea as prefect from about AD 26 to 36. The Roman historian Tacitus, writing around 116, records that Christus, founder of the Christians, was executed under Pilate in the reign of Tiberius. In 1961, archaeologists at Caesarea Maritima found a stone, reused in a later theatre, bearing Pilate's name and title: the first inscription naming him ever found."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-03",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Was crucified",
+          "body": "Crucifixion was Rome's most shameful death, used above all for slaves and rebels. Yet the cross stands at the centre of the Christian faith, because there Christ died for sins, the just for the unjust, to bring us to God. Paul knew the message sounded like foolishness, and preached it anyway.",
+          "refs": ["1 Peter 3:18", "2 Corinthians 5:21", "1 Corinthians 1:18-24"]
+        },
+        {
+          "type": "thread",
+          "title": "Cursed on a tree",
+          "body": "The Law of Moses said that anyone hanged on a tree after execution was under God's curse. For many Jews, that verse made a crucified Messiah unthinkable. Paul turns it around: Christ redeemed us from the curse of the Law by becoming a curse for us. The very shame of the cross is part of its meaning.",
+          "refs": ["Deuteronomy 21:22-23", "Galatians 3:13"]
+        },
+        {
+          "type": "objection",
+          "title": "\"Why would God need a death to forgive?\"",
+          "body": "Real forgiveness always costs the one who forgives; the wrong is absorbed rather than repaid. Scripture presents the cross as God bearing that cost himself, not an angry Father punishing a reluctant Son. Jesus lays down his life willingly, and God was in Christ reconciling the world. The New Testament uses many images for this: sacrifice, ransom, victory, and dying in our place.",
+          "refs": ["John 10:17-18", "Romans 5:8", "2 Corinthians 5:19", "Mark 10:45"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-04",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "Dead and buried",
+          "body": "Jesus really died. The soldiers found him already dead, and a spear brought out blood and water. The burial is in the creed, as in Paul's gospel summary, because a burial confirms a death: he was laid in a known tomb, closed with a stone. The resurrection that follows is not a recovery from a faint.",
+          "refs": ["John 19:33-35", "Mark 15:42-47", "1 Corinthians 15:3-4"]
+        },
+        {
+          "type": "history",
+          "title": "A summary older than the Gospels",
+          "body": "Paul wrote 1 Corinthians in the mid-50s, but he says he is passing on what he himself received: died, buried, raised, appeared. The phrasing is compact and formula-like. Many scholars, including skeptical ones, think Paul received it within a few years of the crucifixion. It is the creed's oldest ancestor, already in the New Testament.",
+          "refs": ["1 Corinthians 15:3-8"]
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-05",
+      "slides": [
+        {
+          "type": "doctrine",
+          "title": "He descended to the dead",
+          "body": "Having truly died, Jesus entered the realm of the dead, as every human does at death. At Pentecost Peter applied Psalm 16 to him: God would not abandon his soul to Hades, nor let him undergo decay. This phrase was not in the old Roman creed; it first appears in creeds in the mid-300s.",
+          "refs": ["Acts 2:24-31", "Psalms 16:10", "Matthew 12:40", "Romans 10:7"]
+        },
+        {
+          "type": "word",
+          "title": "Hell, or the place of the dead?",
+          "term": "hadēs",
+          "lang": "Greek",
+          "gloss": "the realm of the dead",
+          "body": "In the New Testament, *Hades*, like Hebrew *Sheol*, usually names the realm of the dead in general, not the place of final punishment, for which Jesus uses *Gehenna*. Older English used *hell* for both. That is why many modern versions of the creed say *he descended to the dead*.",
+          "refs": ["Psalms 16:10", "Acts 2:27", "Matthew 10:28"]
+        },
+        {
+          "type": "misread",
+          "title": "The spirits in prison",
+          "body": "Peter says Christ \"went and made proclamation to the spirits now in prison\", who were disobedient in Noah's day. Interpreters differ widely. Some read it as Christ announcing his victory to fallen spirits; some as Christ preaching through Noah long before; some as linked to his descent among the dead. It is one of the hardest passages in the New Testament.",
+          "refs": ["1 Peter 3:18-20", "1 Peter 4:6", "Ephesians 4:8-10"]
+        },
+        {
+          "type": "history",
+          "title": "How the churches read this line",
+          "body": "Catholic and Orthodox Christians see the descent as a victory in which Christ freed the righteous dead; Eastern icons of the resurrection show him raising Adam and Eve. Lutherans confess a triumphant descent. Calvin read it as Christ enduring God-forsakenness on the cross. The Westminster Larger Catechism takes it as his remaining under death's power until the third day. Some Protestants omit the line. All agree he truly died."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-06",
+      "slides": [
+        {
+          "type": "recall",
+          "question": "Why do many modern versions of the creed say \"he descended to the dead\" rather than \"into hell\"?",
+          "options": [
+            "Because the phrase was found to be a recent invention",
+            "Because the old word hell translated a term for the realm of the dead in general",
+            "Because all churches now reject the idea of a descent",
+            "Because Pilate's role was removed from the creed"
+          ],
+          "answer": 1,
+          "explain": "Older English used hell for both Hades or Sheol, the realm of the dead, and Gehenna, the place of final punishment. The creed's phrase concerns the first. Churches still differ on what Christ did there, but all affirm that he truly died."
+        }
+      ]
+    },
+    {
+      "id": "apostles-creed-04-07",
+      "slides": [
+        {
+          "type": "pause",
+          "body": "Christ went all the way down: suffering, death, the grave. Is there a place in your own life that feels too low for God to reach? Bring it to him in a few honest words."
+        }
+      ]
+    }
+  ]
+}
